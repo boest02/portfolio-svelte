@@ -19,8 +19,9 @@
     :global(h2) {
       font-size: 1.15rem;
       font-weight: bolder;
-      margin-block: 20px 10px;
-      margin-inline: 2px;
+      font-style: italic;
+      margin-block: 28px 14px;
+      margin-inline: 6px;
     }
 
     :global(h3) {
@@ -112,6 +113,7 @@
 
       :global(h2) {
         font-size: 1rem;
+        margin-block: 24px 12px;
       }
 
       :global(h3) {
