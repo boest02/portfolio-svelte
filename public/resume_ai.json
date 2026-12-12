@@ -722,6 +722,33 @@
       ],
       "images": [],
       "start": "2024"
+    },
+    {
+      "name": "iFrame Service",
+      "type": "Work Project: Component",
+      "start": "2022",
+      "tech": [
+        "JavaScript",
+        "ES6 Classes",
+        "HTML5",
+        "Cross-Window Messaging",
+        "Iframe Integration"
+      ],
+      "images": [
+        {
+          "alt": "iFrame Service architecture diagram",
+          "url": "/images/screenshots/iFrame Service Diagram.png"
+        }
+      ],
+      "description": "Built a reusable JavaScript service that coordinates communication between a parent page and registered third-party or internal iframes. The service listens for cross-window postMessage events from supported PCH iframe sources, identifies the originating iframe, and routes lifecycle and custom events to the appropriate handlers. It also updates the parent-page iframe height when embedded content reports a resize, allowing dynamic experiences to fit their content without a fixed-height frame.",
+      "highlights": [
+        "Registered and tracked multiple iframe elements by DOM id, attaching optional event callbacks to each iframe.",
+        "Used a single window message listener for all registered iframes, starting it when the first iframe is registered and removing it when the last is unregistered.",
+        "Handled ready, resize, and done lifecycle events, while routing unrecognized event types to custom callbacks for extensibility.",
+        "Resolved the target iframe using the message source and parent id, including a predefined iframe id for the pch.mpo source.",
+        "Adjusted iframe height from the dimensions reported by the embedded experience, with optional padding, so the parent page could accommodate changing content."
+      ],
+      "url": ""
     }
   ]
 }
