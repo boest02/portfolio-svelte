@@ -48,7 +48,7 @@
     { path: "/blog", component: Blog, name: "Blog" },
   ];
 
-  if (page) navigate(post ? `\\${page}?post=${post}` : `\\${page}`);
+  if (page) navigate(post ? `/${page}?post=${post}` : `/${page}`);
 </script>
 
 <Router {url}>
