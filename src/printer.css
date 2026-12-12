@@ -146,14 +146,28 @@
     page-break-after: avoid !important;
   }
 
+  .experience-wrapper .consolidated-experience-wrapper > section > h2 {
+    /* Keep the company heading with the first role heading beneath it. */
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
+  }
+
   .experience-wrapper .heading-wrapper {
     display: flex !important;
     flex-direction: row !important;
     align-items: baseline !important;
     gap: 8pt !important;
     margin: 2pt 12pt !important;
-    break-inside: avoid;
-    page-break-inside: avoid;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    /* Keep a role heading with the first bullet/description that follows. */
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
+  }
+
+  .experience-wrapper .heading-wrapper + .highlights-wrapper {
+    break-before: avoid-page !important;
+    page-break-before: avoid !important;
   }
 
   .experience-wrapper .heading-wrapper dt {
