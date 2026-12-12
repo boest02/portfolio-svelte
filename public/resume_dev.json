@@ -358,7 +358,8 @@
                 "Used an AI-assisted build workflow combining Grok Bot and a cloud coding agent. Work is assigned numbered work items, developed on branches, and submitted as PRs with tests and screenshots. Every PR receives Stephen's review, and only Stephen merges.",
                 "Configured GitOps deployment so merges to the main branch trigger production deployment. Secrets are kept in environment configuration, Delinea, or encrypted database storage, never committed to Git."
             ],
-            "url": ""
+            "url": "",
+            "start": "11-2026"
         },
         {
             "name": "Front-End Testing & Coverage Initiative",
