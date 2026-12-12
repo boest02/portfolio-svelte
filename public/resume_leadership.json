@@ -269,6 +269,28 @@
     ],
     "projects": [
         {
+            "name": "Merge Me: GitLab Merge Request Review Board",
+            "type": "Work Project: AI-Assisted Developer Tool (Team Demonstration)",
+            "tech": [
+                "GitLab",
+                "AI-Assisted Development",
+                "Merge Request Workflows",
+                "Workflow Automation",
+                "API Caching"
+            ],
+            "images": [],
+            "description": "Designed and built Merge Me using AI-assisted development to make GitLab merge request review work easier to organize and coordinate. The application provides a focused review board with GitLab sign-in, label-based grouping, and claim/release workflows so reviewers can see and coordinate ownership of work. Caching was included to limit repeated API requests. The tool is currently being demonstrated to the engineering team for potential adoption; it has not been represented as a production rollout.",
+            "highlights": [
+                "Built the application using an AI-assisted development workflow, translating an engineering coordination need into a working tool.",
+                "Implemented GitLab sign-in to connect the review experience to GitLab.",
+                "Organized merge requests into groups using labels to make review queues easier to scan.",
+                "Added claim and release workflows to make reviewer ownership and availability visible to teammates.",
+                "Used caching to reduce repeated API requests and limit load on the GitLab integration.",
+                "Demonstrating the tool to the team and gathering feedback for potential adoption; production adoption has not yet occurred."
+            ],
+            "url": ""
+        },
+        {
             "name": "Front-End Testing & Coverage Initiative",
             "type": "Work Project: Engineering Quality Improvement",
             "tech": [
