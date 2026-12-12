@@ -1,101 +1,209 @@
+@page {
+  size: Letter;
+  margin: 0.45in 0.5in;
+}
+
 @media print {
-    /* styles here */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
 
-    * {
-        vertical-align: top;
-    }
+  html,
+  body,
+  #app {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    color: #111 !important;
+  }
 
-    nav,
-    footer {
-        display: none;
-    }
+  body {
+    font-size: 9.5pt !important;
+    line-height: 1.2 !important;
+    background-image: none !important;
+    backdrop-filter: none !important;
+  }
 
-    a {
-        text-decoration: none;
-    }
+  nav,
+  footer,
+  .resume-wrapper > .tool-bar,
+  .resume-wrapper > h1 {
+    display: none !important;
+  }
 
-    body {
-        background-image: unset;
-        margin: 0;
-        padding: 0;
+  .main-content {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    backdrop-filter: none !important;
+  }
 
-        .resume-wrapper>.tool-bar {
-            display: none !important;
-        }
+  .main-content .page-content,
+  .resume-wrapper {
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
 
-        .main-content {
-            width: 100%;
-            margin: 0 auto;
-            padding: 0;
-            font-size: 95%;
+  a {
+    color: #111 !important;
+    text-decoration: none !important;
+  }
 
-            .page-content {
-                padding: 0 !important;
-                margin: 0 auto;
-                box-shadow: unset;
-                opacity: 1;
+  .outline-wrapper {
+    display: flex !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    gap: 16pt !important;
+    margin: 0 0 12pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
 
-                .block {
-                    margin: 5px;
-                }
+  .outline-wrapper .my-photo {
+    display: none !important;
+  }
 
-                &>h1 {
-                    display: none;
-                }
+  .outline-wrapper section {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    gap: 12pt !important;
+    margin: 0 !important;
+  }
 
-                li {
-                    font-size: 90%;
-                }
+  .outline-wrapper .info-section ul {
+    gap: 2pt !important;
+  }
 
-                .company-link {
-                    display: none;
-                }
+  .block {
+    margin: 0 0 8pt !important;
+    break-inside: auto;
+    page-break-inside: auto;
+  }
 
-                h2 {
-                    font-size: 95%;
-                }
+  .block > h2 {
+    margin: 5pt 0 4pt !important;
+    padding-bottom: 2pt !important;
+    border-bottom: 1px solid #777 !important;
+    font-size: 10pt !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
 
-                .summary-wrapper,
-                .skills-wrapper,
-                .experience-wrapper,
-                .education-wrapper {
-                    font-size: 95%;
-                }
+  .summary-wrapper p {
+    width: auto !important;
+    margin: 3pt 8pt !important;
+    text-indent: 12pt !important;
+    orphans: 2;
+    widows: 2;
+  }
 
-                .skills-wrapper {
-                    .table-wrapper {
-                        margin: 10px 0;
-                    }
-                }
+  .skills-wrapper .table-wrapper {
+    margin: 4pt 0 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
 
-                .education-wrapper {
-                    .alignment-wrapper {
-                        margin-inline-start: 20px;
-                        padding-bottom: 0;
-                    }
-                }
+  .skills-wrapper .table-wrapper dl {
+    grid-template-columns: 1.1fr 4fr !important;
+    gap: 4pt !important;
+  }
 
-                .experience-wrapper {
-                    margin: 0;
+  .skills-wrapper .table-wrapper dd {
+    padding-left: 4pt !important;
+  }
 
-                    .highlights-wrapper {
-                        font-size: 95%;
-                        margin: 5px;
-                    }
+  /* Flex containers can be treated as indivisible by browser print layout.
+     Use normal block flow so work history can continue across pages. */
+  .experience-wrapper section,
+  .experience-wrapper .consolidated-experience-wrapper,
+  .experience-wrapper .consolidated-experience-wrapper section {
+    display: block !important;
+    margin: 0 0 7pt !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
 
-                    .past-experience-wrapper {
-                        .highlights-wrapper {
-                            margin: 5px 30px 5px 10px;
-                        }
-                    }
+  .experience-wrapper .consolidated-experience-wrapper section > h2 {
+    margin: 5pt 0 2pt !important;
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
 
-                    .bullets-wrapper {
-                        margin-block: 0;
-                    }
-                }
-            }
-        }
+  .experience-wrapper .heading-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: baseline !important;
+    gap: 8pt !important;
+    margin: 2pt 12pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
 
+  .experience-wrapper .heading-wrapper dt {
+    flex-basis: 100%;
+  }
 
-    }
+  .experience-wrapper .heading-wrapper dd {
+    white-space: nowrap !important;
+  }
+
+  .experience-wrapper .highlights-wrapper {
+    margin: 2pt 18pt 6pt !important;
+    font-size: 9pt !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  .experience-wrapper .bullets-wrapper {
+    display: block !important;
+    margin: 2pt 8pt !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  .experience-wrapper .bullets-wrapper .list-item {
+    display: list-item !important;
+    list-style: disc outside !important;
+    margin: 0 0 3pt 12pt !important;
+    padding: 0 !important;
+    border: 0 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .education-wrapper .alignment-wrapper {
+    margin: 0 10pt !important;
+    padding: 0 !important;
+  }
+
+  .education-wrapper .alignment-wrapper section {
+    display: block !important;
+    margin: 0 0 5pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: #111 !important;
+  }
 }
