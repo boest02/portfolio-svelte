@@ -12,12 +12,12 @@
     width: 100%;
 
     :global(h1) {
-      font-size: 1.4rem;
+      font-size: 1.8rem;
       font-weight: 600;
     }
 
     :global(h2) {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       font-weight: bolder;
       margin-block: 20px 10px;
       margin-inline: 2px;
@@ -107,7 +107,7 @@
     // mobile
     @media only screen and (max-width: 480px) {
       :global(h1) {
-        font-size: 1.1rem;
+        font-size: 1.4rem;
       }
 
       :global(h2) {
