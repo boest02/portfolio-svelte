@@ -762,7 +762,8 @@
         "Added CSS animations to show progress moving between steps and to provide a brief visual completion effect.",
         "Included a live example control that advances the progress state, demonstrating how the component can respond to application events."
       ],
-      "images": []
+      "images": [],
+      "start": "2024"
     },
     {
       "name": "Reusable Contextual Tooltip Component",
@@ -785,7 +786,8 @@
         "Added scroll-distance awareness so the tooltip closes when the user moves far enough away from the original trigger, keeping stale contextual help from remaining open.",
         "Provided backdrop and close-icon dismissal behavior for a focused, self-contained interaction."
       ],
-      "images": []
+      "images": [],
+      "start": "2024"
     }
   ]
 }
