@@ -19,11 +19,12 @@
   });
 
   function updateResumeUrl(event: Event) {
-    // Read the selected value directly, so navigation never uses a stale bound value.
+    // Keep the selected variant in the URL without reloading the page.
+    // The bound resumeType updates fetchJson reactively.
     const selectedType = (event.currentTarget as HTMLSelectElement).value;
     const nextUrl = new URL(window.location.href);
     nextUrl.searchParams.set("type", selectedType);
-    window.location.assign(nextUrl.toString());
+    window.history.replaceState({}, "", nextUrl.toString());
   }
 
   document.body.setAttribute("data-page-name", "resume");
