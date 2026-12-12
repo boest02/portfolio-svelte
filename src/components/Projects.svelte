@@ -29,7 +29,8 @@
         const match = value.match(/^(\d{2})-(\d{4})$/);
         if (match) return Number(match[2]) * 100 + Number(match[1]);
         const year = value.match(/\d{4}/);
-        return year ? Number(year[0]) * 100 : 0;
+        // Year-only or season-only dates use midyear for sensible approximate ordering.
+        return year ? Number(year[0]) * 100 + 50 : 0;
     };
 
     const dataProvider = (newData: any[]) => {
