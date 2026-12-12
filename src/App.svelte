@@ -11,22 +11,17 @@
 
   export let url = "";
 
+  // Keep the public resume selector focused on the three primary versions.
   const resumeFiles: Record<string, string> = {
     dev: "resume_dev.json",
     leadership: "resume_leadership.json",
-    ba: "business_analyst.json",
     ai: "resume_ai.json",
-    hardware: "resume_hw.json",
-    sales: "resume_sales.json",
   };
 
   const resumeLabels: Record<string, string> = {
     dev: "Software Engineering",
     leadership: "Technical Leadership",
-    ba: "TPM / Business Analysis",
     ai: "AI & Automation",
-    hardware: "Systems Engineering",
-    sales: "Solutions / Sales Engineering",
   };
 
   const urlParams = new URLSearchParams(window.location.search);
