@@ -1,68 +1,57 @@
 <script lang="ts">
-  import type { SvelteHTMLElements } from "svelte/elements";
   import BlogPost from "../components/BlogPost.svelte";
   import { getBlogPost } from "../ts/utils";
 
-  type Post = {
-    title: string;
-    fileName: string;
-  };
+  type Post = { title: string; fileName: string };
 
   const blogPosts: Post[] = [
-    {
-      title: "Vanilla CSS vs Tailwind CSS",
-      fileName: "000001",
-    },
-    {
-      title: "The Hidden Costs of Overloading Your Project with NPM Packages",
-      fileName: "000002",
-    },
-    {
-      title: "CSS Nesting: When to Use It and When to Avoid It",
-      fileName: "000003",
-    },
+    { title: "Vanilla CSS vs Tailwind CSS", fileName: "000001" },
+    { title: "The Hidden Costs of Overloading Your Project with NPM Packages", fileName: "000002" },
+    { title: "CSS Nesting: When to Use It and When to Avoid It", fileName: "000003" },
+    { title: "AI Prompts Are the New Programming Language", fileName: "000004" },
   ];
 
-  let message: any = {};
-
   const urlParams = new URLSearchParams(window.location.search);
-  const post: string = urlParams.get("post") || "000001";
-  const postObj: Post = blogPosts.find((p) => p.fileName === post) || blogPosts[0];
+  const requestedPost = urlParams.get("post") || "000001";
+  const postObj = blogPosts.find((post) => post.fileName === requestedPost) || blogPosts[0];
+  const currentPost = postObj.fileName;
+  const postUrl = `${window.location.origin}/blog?post=${currentPost}`;
+  let message: HTMLElement;
+  const blogPost = getBlogPost(`/blog/${currentPost}.md`);
 
-  const copyToClipboard = () => {
-    navigator.clipboard.writeText(
-      `${window.location.origin}/blog/${currentPost}`
-    );
-    message.classList.toggle('show');
-    setTimeout(() => message.classList.toggle('show'), 1200);
-  }
+  const copyToClipboard = async () => {
+    try {
+      await navigator.clipboard.writeText(postUrl);
+      message?.classList.add("show");
+      window.setTimeout(() => message?.classList.remove("show"), 1600);
+    } catch (error) {
+      console.error("Unable to copy blog link:", error);
+    }
+  };
 
-  let currentPost = postObj.fileName;
-  let blogPost = getBlogPost(`/blog/${currentPost}.md`).then((p) => p);
-
-  const selectHandler = (evt) => {
-    window.location = `${window.location.origin}/blog/${evt.target?.value}`;
+  const selectHandler = (event: Event) => {
+    const target = event.target as HTMLSelectElement;
+    window.location.href = `/blog?post=${target.value}`;
   };
 
   document.body.setAttribute("data-page-name", "blog");
 </script>
 
 <svelte:head>
-  <title>Stephen Boettcher - Blog</title>
-  <link rel="canonical" href="https://sboettcher.com/blog" />
-  <meta name="description" content="Stephen Boettcher's blog" />
+  <title>{postObj.title} | Stephen Boettcher</title>
+  <link rel="canonical" href={postUrl} />
+  <meta name="description" content={postObj.title + " | Stephen Boettcher's blog"} />
+  <meta property="og:title" content={postObj.title} />
+  <meta property="og:url" content={postUrl} />
+  <meta property="og:type" content="article" />
 </svelte:head>
 
 <div class="blog-wrapper page-content">
   <div class="blog-selector">
     <label for="posts">Blog Selector</label>
-    <select name="posts" id="posts" on:change={selectHandler}>
-      {#each blogPosts as blogPost}
-        {#if blogPost.fileName === currentPost}
-          <option selected value={blogPost.fileName}>{blogPost.title}</option>
-        {:else}
-          <option value={blogPost.fileName}>{blogPost.title}</option>
-        {/if}
+    <select name="posts" id="posts" value={currentPost} on:change={selectHandler}>
+      {#each blogPosts as post}
+        <option value={post.fileName}>{post.title}</option>
       {/each}
     </select>
   </div>
@@ -71,17 +60,14 @@
     <div class="blog-post">
       {#await blogPost}
         <h2>Loading...</h2>
-      {:then blogPost}
+      {:then content}
         <aside bind:this={message} class="message">Copied to clipboard!</aside>
-        <div
-          class="perma-link"
-          on:click={copyToClipboard}
-          title="copy link to clipboard"
-        >
-        <i class="fa-solid fa-link"></i>
-        </div>
-
-        <BlogPost data={blogPost} />
+        <button class="perma-link" type="button" on:click={copyToClipboard}
+          title="Copy a link to this post" aria-label="Copy a link to this post">
+          <i class="fa-solid fa-link"></i>
+          <span>Get a link</span>
+        </button>
+        <BlogPost data={content} />
       {/await}
     </div>
   </div>
@@ -97,6 +83,7 @@
     min-height: 100vh;
     border-radius: 10px;
     background: rgba(81, 50, 27, 0.35);
+
     .blog-selector {
       display: flex;
       align-items: center;
@@ -105,9 +92,7 @@
       place-self: end;
       margin-right: 30px;
 
-      label {
-        font-weight: 700;
-      }
+      label { font-weight: 700; }
 
       select {
         max-width: 375px;
@@ -130,6 +115,7 @@
       background-color: #f0f0f0;
       box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
     }
+
     .blog-post {
       margin-top: 40px;
       padding: 20px;
@@ -143,57 +129,40 @@
         outline: 0.5px solid gray;
         border-radius: 5px;
         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-        padding-inline: 2px;
+        padding: 8px 10px;
         position: absolute;
         right: 100px;
-        height: 35px;
-        width: fit-content;
-        padding-inline: 10px;
         display: none;
         place-content: center;
-        transition: opacity 1s;
 
-        &:global(.show) {
+        &.show {
           display: grid;
-          animation: 1s ease-out forwards float-in-out;
+          animation: float-in-out 1.6s ease-out forwards;
         }
       }
 
       .perma-link {
         color: #000;
-        font-size: 1.2rem;
+        font-size: 1rem;
         text-decoration: none;
         outline: 0.5px solid #000;
+        border: 0;
         border-radius: 5px;
         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-        padding-inline: 2px;
+        padding: 6px 10px;
         position: absolute;
         right: 50px;
         top: -20px;
-        height: 35px;
-        width: 40px;
-        display: grid;
-        place-content: center;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: #f0f0f0;
+        cursor: pointer;
 
-
-        &::before {
-          content: 'Get a link';
-          width: 200px;
-          left: -25%;
-          font-size: .7rem;
-          position: absolute;
-          top: -20px;
-          color: #000;
-        }
-
-        &:hover {
-          background: gray;
-          color: #fff;
-        }
+        &:hover { background: gray; color: #fff; }
       }
     }
 
-    // mobile
     @media only screen and (max-width: 480px) {
       width: 98%;
       font-size: 90%;
@@ -204,11 +173,10 @@
         align-items: start;
         margin: 0 auto;
         width: 95%;
-        select {
-          max-width: unset;
-          width: 100%;
-        }
+
+        select { max-width: unset; width: 100%; }
       }
+
       .blog-post-layout {
         display: flex;
         flex-direction: column-reverse;
@@ -218,30 +186,15 @@
 
         .blog-post {
           padding-inline: 10px;
-
-          .perma-link {
-            transform: scale(.9);
-            right: 10px;
-          }
+          .perma-link { right: 10px; }
         }
       }
     }
   }
 
   @keyframes float-in-out {
-    0% {
-      top: -50px;
-      opacity: 0;
-    }
-
-    75% {
-      top: -20px;
-      opacity: .9;
-    }
-
-    100% {
-      top: -20px;
-      opacity: .2;
-    }
+    0% { top: -50px; opacity: 0; }
+    25% { top: -20px; opacity: 0.9; }
+    100% { top: -20px; opacity: 0.2; }
   }
 </style>
