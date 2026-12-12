@@ -18,9 +18,11 @@
     return res.json();
   });
 
-  function updateResumeUrl() {
+  function updateResumeUrl(event: Event) {
+    // Read the selected value directly, so navigation never uses a stale bound value.
+    const selectedType = (event.currentTarget as HTMLSelectElement).value;
     const nextUrl = new URL(window.location.href);
-    nextUrl.searchParams.set("type", resumeType);
+    nextUrl.searchParams.set("type", selectedType);
     window.location.assign(nextUrl.toString());
   }
 
