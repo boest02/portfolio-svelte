@@ -1,15 +1,12 @@
-
 export async function getBlogPost(path: string) {
-    let blogPost: string = '';
-
-    await fetch(path)
-        .then(response => response.text())
-        .then(text => {
-            blogPost = text;
-        })
-        .catch(error => {
-            console.error(error);
-        });
-
-    return blogPost;
+  try {
+    const response = await fetch(path);
+    if (!response.ok) {
+      throw new Error(`Unable to load blog post (${response.status})`);
+    }
+    return await response.text();
+  } catch (error) {
+    console.error(error);
+    return "# Unable to load this post\n\nPlease try again later.";
+  }
 }
