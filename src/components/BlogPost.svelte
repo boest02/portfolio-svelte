@@ -70,6 +70,17 @@
       box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.2);
     }
 
+    :global(img[alt$="logo"]) {
+      display: inline-block;
+      width: 28px;
+      height: 28px;
+      max-width: none;
+      object-fit: contain;
+      vertical-align: middle;
+      margin: 0 8px 0 0;
+      box-shadow: none;
+    }
+
     :global(pre) {
       background-color: hsl(219.2deg 50.55% 7.9%);
       color: #fff;
