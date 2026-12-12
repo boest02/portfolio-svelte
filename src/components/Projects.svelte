@@ -12,6 +12,9 @@
     let projectsElement: any = null;
     let dialogProject: any = null;
     let dialog:HTMLDialogElement | null = null;
+    let featuredProjects: any[] = [];
+    let additionalProjects: any[] = [];
+    let personalProjects: any[] = [];
 
     const openDialog = (project: any) => {
         dialog.open(Project, project);
