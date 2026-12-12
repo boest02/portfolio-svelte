@@ -41,7 +41,7 @@
 
 <article class="portfolio-wrapper">
     <h2>Portfolio</h2>
-    <section class="bubble-tracking">
+    <section class="bubble-tracking" id="progress-tracker">
         <details open class="stuff">
             <summary class="header">
                 <h3>Sequential Progress Tracking Component</h3>
@@ -57,7 +57,7 @@
             <ProgressBubbles {bubbles} {completed} />
         </details>
     </section>
-    <section class="tool-tips">
+    <section class="tool-tips" id="contextual-tooltips">
         <details class="stuff">
             <summary class="header">
                 <h3>Custom Tooltips</h3>
