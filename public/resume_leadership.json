@@ -77,7 +77,7 @@
                 "Authored 105 GitLab merge requests, 80 of which merged, and reviewed/approved 253 teammate merge requests that merged between mid-June and November 8, 2026. Helped establish a peer-review-first process supported by automated checks.",
                 "Led the migration of customer-facing address search from Google Places to Precisely, using provider abstraction, feature flags, and automatic Google failover to reduce deployment risk.",
                 "Contributed to ongoing security remediation by reviewing and prioritizing 118 open findings, coordinating dependency-related fixes, and tracking remediation progress with the engineering team.",
-                "Built Merge Me, an AI-developed GitLab merge request review board with GitLab sign-in, label-based grouping, claim/release workflows, and caching to limit API load; currently demonstrating it to the team for potential adoption."
+                "Designed and built Merge Me, an AI-assisted GitLab review-queue application, using a structured cloud-agent workflow with numbered work items, branch-based pull requests, automated tests and screenshots, and mandatory human review; retained sole merge approval while using GitOps-based deployment."
             ]
         },
         {
@@ -272,21 +272,29 @@
             "name": "Merge Me: GitLab Merge Request Review Board",
             "type": "Work Project: AI-Assisted Developer Tool (Team Demonstration)",
             "tech": [
-                "GitLab",
-                "AI-Assisted Development",
-                "Merge Request Workflows",
-                "Workflow Automation",
-                "API Caching"
+                "SvelteKit",
+                "Svelte 5",
+                "PostgreSQL",
+                "GitLab OAuth",
+                "GitLab REST API",
+                "Vitest",
+                "GitOps",
+                "AI-Assisted Development"
             ],
             "images": [],
-            "description": "Designed and built Merge Me using AI-assisted development to make GitLab merge request review work easier to organize and coordinate. The application provides a focused review board with GitLab sign-in, label-based grouping, and claim/release workflows so reviewers can see and coordinate ownership of work. Caching was included to limit repeated API requests. The tool is currently being demonstrated to the engineering team for potential adoption; it has not been represented as a production rollout.",
+            "description": "Designed and built Merge Me, a shared GitLab merge-request review queue for engineering teams at Optimum. It retrieves open merge requests from selected projects and presents them in a coordinated review workspace, making queue status, reviewer ownership, readiness, and merge blockers visible without navigating through individual GitLab pages. The application runs on Optimum's internal OBP platform, uses PostgreSQL, and is deployed through GitOps. The current build is being demonstrated to the engineering team for potential adoption.",
             "highlights": [
-                "Built the application using an AI-assisted development workflow, translating an engineering coordination need into a working tool.",
-                "Implemented GitLab sign-in to connect the review experience to GitLab.",
-                "Organized merge requests into groups using labels to make review queues easier to scan.",
-                "Added claim and release workflows to make reviewer ownership and availability visible to teammates.",
-                "Used caching to reduce repeated API requests and limit load on the GitLab integration.",
-                "Demonstrating the tool to the team and gathering feedback for potential adoption; production adoption has not yet occurred."
+                "Built with SvelteKit and Svelte 5, backed by PostgreSQL and hosted on Optimum's internal OBP platform.",
+                "Implemented GitLab OAuth sign-in restricted to the organization's GitLab group.",
+                "Created a review Board with Ready for review, In review, Changes requested, and Approved columns, grouped by project and label.",
+                "Added reviewer workflows including I'll Review to claim a card, Release Ownership to return it to the queue, Move to... status changes, and maintainer-managed ownership.",
+                "Displayed review context on each card, including approvals, outstanding issues, commits behind, pipeline status, and merge blockers.",
+                "Added an alternate searchable List view and a separate Not Ready List with filtering and a Bring to Board action.",
+                "Implemented per-user settings for project selection, light/dark/automatic themes, and rebase warning thresholds.",
+                "Designed a rate-conscious GitLab REST API integration using one merge-request list request and one batched pipeline request per project, with caching. Avoided per-card requests and webhooks; the application does not write to GitLab.",
+                "Built a Vitest test suite with 927 tests passing on the latest build.",
+                "Used an AI-assisted build workflow combining Grok Bot and a cloud coding agent. Work is assigned numbered work items, developed on branches, and submitted as PRs with tests and screenshots. Every PR receives Stephen's review, and only Stephen merges.",
+                "Configured GitOps deployment so merges to the main branch trigger production deployment. Secrets are kept in environment configuration, Delinea, or encrypted database storage, never committed to Git."
             ],
             "url": ""
         },
