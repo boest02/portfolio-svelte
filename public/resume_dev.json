@@ -343,7 +343,20 @@
                 "GitOps",
                 "AI-Assisted Development"
             ],
-            "images": [],
+            "images": [
+                {
+                    "alt": "Merge Me review board showing Ready for Review, In Review, Changes Requested, and Approved columns",
+                    "url": "/images/merge-me/1-board-redacted.jpg"
+                },
+                {
+                    "alt": "Merge Me searchable merge request list view",
+                    "url": "/images/merge-me/2-list-redacted.jpg"
+                },
+                {
+                    "alt": "Merge Me not-ready merge request search and filtering view",
+                    "url": "/images/merge-me/3-not-ready-search-redacted.jpg"
+                }
+            ],
             "description": "Designed and built Merge Me, a shared GitLab merge-request review queue for engineering teams at Optimum. It retrieves open merge requests from selected projects and presents them in a coordinated review workspace, making queue status, reviewer ownership, readiness, and merge blockers visible without navigating through individual GitLab pages. The application runs on Optimum's internal OBP platform, uses PostgreSQL, and is deployed through GitOps. The current build is being demonstrated to the engineering team for potential adoption.",
             "highlights": [
                 "Built with SvelteKit and Svelte 5, backed by PostgreSQL and hosted on Optimum's internal OBP platform.",
