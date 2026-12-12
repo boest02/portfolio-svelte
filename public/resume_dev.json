@@ -1,7 +1,7 @@
 {
     "basics": {
         "name": "Stephen L Boettcher",
-        "label": "Senior Software Engineer | AI-Assisted Engineering | Front-End Architecture | Technical Leadership",
+        "label": "Senior Software Engineer | Front-End & Full-Stack Development",
         "image": "/src/images/Me.JPG",
         "email": "boest02@gmail.com",
         "phone": "516-220-4640",
@@ -9,14 +9,14 @@
         "linkedin_url": "linkedin.com/in/stephenboettcher",
         "github_url": "github.com/boest02",
         "res_summary": [
-            "Senior Software Engineer with 25+ years of experience designing, building, and modernizing enterprise software across desktop, web, and cloud-based applications. Throughout my career I've continually reinvented myself, evolving from C and Win32 development to engineering leadership, business analysis, and modern front-end engineering using TypeScript, Svelte, React, and AI-assisted development workflows.",
-            "Known for improving engineering organizations through technical leadership, developer productivity initiatives, scalable architecture, and quality engineering. Experienced leading cross-functional teams, mentoring developers, modernizing legacy systems, and partnering with product, design, and business stakeholders to deliver maintainable, customer-focused solutions. Recently focused on adopting AI-assisted engineering practices including Cursor, Model Context Protocol (MCP) integrations, AI-assisted testing, and automated development workflows to accelerate delivery while improving software quality."
+            "Senior Software Engineer with 25+ years of experience building and modernizing software across enterprise, web, and cloud environments. Combines hands-on front-end expertise in TypeScript, JavaScript, Svelte, React, and modern web architecture with a deep foundation in C, Win32, APIs, and systems integration.",
+            "Brings a strong focus on engineering quality and delivery, including expanding automated test coverage, improving code-review practices, modernizing integrations, and introducing AI-assisted engineering workflows. Experienced mentoring developers and working across product, design, QA, and business teams to turn complex requirements into maintainable software."
         ],
         "home_summary": [
             "Welcome! This portfolio is a work in progress, evolving as I refine and expand my work. Built with Svelte, SASS, and a touch of Tailwind CSS, it's hosted on Netlify. I've also added a Blog section, where I share insights and experiences using markdown-based posts.",
             "I'm a seasoned web technology leader with a deep foundation in front-end development, specializing in crafting dynamic, accessible, and user-friendly web experiences using HTML, CSS, and modern JavaScript frameworks like Svelte, React, and Vue. My expertise also spans into back-end technologies such as PHP, Node.js, and Next.js, enabling me to build seamless full-stack solutions.",
             "Beyond the code, I bring a robust background in technical leadership, project management, and business analysis. I've honed skills in orchestrating cross-functional teams, serving as a Scrum Master to streamline agile delivery, and effectively bridging the gap between complex business needs and impactful technical solutions. My journey in technology started with C programming, developing backup software for Windows, which sharpened my problem-solving skills and attention to detail, qualities that continue to shape my holistic approach to development and project oversight today.",
-            "I thrive on challenges, continuously learning and adapting to the ever-evolving landscape of technology. If you're looking for a professional passionate about performance, usability, and innovation, who can also lead teams and drive projects from concept to completion, let\u2019s connect!"
+            "I thrive on challenges, continuously learning and adapting to the ever-evolving landscape of technology. If you're looking for a professional passionate about performance, usability, and innovation, who can also lead teams and drive projects from concept to completion, let’s connect!"
         ],
         "summary": "",
         "location": {
@@ -69,13 +69,14 @@
             "startDate": "2026-01-01",
             "endDate": "",
             "highlights": [
-                "Develop customer-facing web applications using Svelte, SvelteKit, and TypeScript while collaborating with product managers, UX designers, and backend engineers to deliver scalable, accessible, and high-performance user experiences.",
-                "Redesigned the application's testing strategy by separating Node-based functional tests from DOM-based component tests, creating a scalable architecture that enabled automated test growth from approximately 100 tests to more than 5,000 while driving code coverage toward an 80% organizational goal.",
-                "Championed AI-assisted engineering practices through Cursor by creating reusable Rules, Skills, Model Context Protocol (MCP) integrations, and development standards that improved implementation consistency, accelerated onboarding, increased developer productivity, and streamlined testing and documentation workflows.",
-                "Integrated AI-assisted code review workflows using GitLab Bug Bot, expanded automated quality checks within CI/CD pipelines, and helped establish engineering standards that improve code quality, reduce regressions, and support long-term maintainability.",
-                "Led the migration of customer-facing address search services from Google Places to the Precisely platform, implementing feature flags, provider abstraction, and automatic failover to minimize deployment risk while improving long-term platform flexibility."
-            ],
-            "resume": true
+                "Developed customer-facing applications with Svelte, SvelteKit, and TypeScript, partnering with product, UX, and backend engineering.",
+                "Expanded frontend automated testing from approximately 1% to approximately 85% coverage, building thousands of Vitest and Playwright tests and strengthening the application's quality baseline.",
+                "Designed and operated 12 specialized AI agents for engineering research, root-cause analysis, build and test workflows, code review, production triage, ticketing, documentation, and scheduled automation, with human approval gates and no automated merges.",
+                "Built read-only MCP integrations that gave two engineering teams AI-assisted access to GCP application logs and build/deployment logs. Used these capabilities to investigate noisy production errors, including tracing a stream of approximately 70,000 daily errors to root cause.",
+                "Automated recurring engineering operations, including 15-minute production health checks with log-based triage and alerts, daily defect reporting, ticket and email digests, and AI review checks on merge requests before human review.",
+                "Authored 105 GitLab merge requests, 80 of which merged, and reviewed/approved 253 teammate merge requests that merged between mid-June and November 8, 2026. Helped establish a peer-review-first process supported by automated checks.",
+                "Led the migration of customer-facing address search from Google Places to Precisely, using provider abstraction, feature flags, and automatic Google failover to reduce deployment risk."
+            ]
         },
         {
             "name": "Freelance / Independent Projects",
@@ -94,22 +95,29 @@
         },
         {
             "name": "Publishers Clearing House",
-            "position": "Lead Front-End Developer (Previously Front-End Developer)",
+            "position": "Lead Front-End Developer",
             "url": "https://info.pch.com/",
-            "startDate": "2018-08-01",
+            "startDate": "2019-08-01",
             "endDate": "2025-04-24",
             "highlights": [
-                "Leveraged a background in software engineering, business analysis, and technical leadership to successfully transition back into hands-on software development, eventually progressing into a Lead Front-End Developer role.",
-                "Led development of scalable front-end architectures and reusable component systems supporting multiple high-traffic websites and applications across the PCH ecosystem.",
-                "Directed major initiatives including the redesign and launch of the Weekly Grand Prize website, contributing to a 20% increase in organic traffic through improved user experience, accessibility, and SEO practices.",
-                "Designed and implemented shared UI infrastructure including universal navigation, analytics tracking services, reusable design patterns, and component libraries utilized across more than 15 web properties.",
-                "Partnered closely with product owners, designers, QA teams, and developers to transform complex requirements and designs into practical, testable, and maintainable solutions.",
-                "Played a key role in refining business requirements and UX/UI designs into actionable user stories, technical implementation plans, and acceptance criteria that enabled efficient development and QA validation.",
-                "Championed accessibility improvements across more than 30 pages and applications, helping teams achieve WCAG compliance while improving overall usability and customer experience.",
-                "Developed internal tools and automation solutions that reduced manual effort, improved operational efficiency, and enabled business teams to manage processes more effectively.",
-                "Created reusable UI systems including a tooltip component that generated more than 1,500 positive user feedback responses while improving consistency across multiple applications.",
-                "Mentored developers through code reviews, architecture discussions, pair programming, and technical guidance while helping establish front-end standards and modern development practices.",
-                "Contributed to project estimation, technical planning, backlog refinement, architecture decisions, and long-term platform modernization initiatives."
+                "Led development of reusable front-end architecture and configurable components supporting multiple high-traffic websites across the PCH ecosystem.",
+                "Led the Weekly Grand Prize website redesign, contributing to a 20% increase in organic traffic through improved user experience, accessibility, and SEO.",
+                "Designed shared navigation and UI patterns adopted across more than 15 PCH properties, improving consistency and user journeys.",
+                "Created a reusable tooltip component that generated more than 1,500 positive user feedback responses in its first month.",
+                "Partnered with product, design, QA, and engineering teams to translate business needs into maintainable solutions, and mentored developers through code reviews and technical guidance."
+            ],
+            "resume": true
+        },
+        {
+            "name": "Publishers Clearing House",
+            "position": "Front-End Developer",
+            "url": "https://info.pch.com/",
+            "startDate": "2018-08-01",
+            "endDate": "2019-07-30",
+            "highlights": [
+                "Built a configurable communication module for targeted user messaging and personalized experiences.",
+                "Developed interactive features for customer-facing gaming and content experiences, working with product, QA, and creative teams.",
+                "Collaborated in Agile delivery, contributing to story estimation, implementation, testing, and iterative improvements."
             ],
             "resume": true
         },
@@ -120,35 +128,53 @@
             "startDate": "2013-11-01",
             "endDate": "2018-07-30",
             "highlights": [
-                "Served as the primary liaison between business stakeholders, product owners, QA teams, and software engineers, helping align business objectives with technical implementation strategies.",
-                "Translated complex business requirements into user stories, functional specifications, acceptance criteria, and implementation plans that enabled engineering teams to deliver high-quality solutions.",
-                "Facilitated Agile Scrum processes including sprint planning, backlog refinement, daily standups, retrospectives, release coordination, and stakeholder communication.",
-                "Leveraged prior software engineering and engineering leadership experience to effectively bridge communication between technical and non-technical audiences.",
-                "Coordinated integrations involving legacy systems, third-party vendors, and internal applications while maintaining delivery timelines and system reliability.",
-                "Partnered closely with product owners and development teams to refine requirements, identify technical dependencies, and ensure features could be efficiently developed and tested.",
-                "Developed a strong understanding of modern web application architecture, user experience, and front-end development practices while working closely with engineering teams on customer-facing applications.",
-                "Built upon an established software engineering foundation by independently studying HTML, CSS, JavaScript, and modern web development practices, laying the groundwork for a successful transition back into hands-on software development."
+                "Led discovery and requirements gathering for cross-functional software initiatives, translating business needs into user stories, functional specifications, and acceptance criteria.",
+                "Served as Scrum Master for multiple Agile teams, facilitating planning, standups, backlog refinement, retrospectives, and stakeholder reviews.",
+                "Designed and helped deliver an internal Contest Tracking System supporting prize tracking, drawings, and winner fulfillment.",
+                "Coordinated delivery across business stakeholders, engineering, QA, database teams, and third-party vendors, including integrations with legacy systems.",
+                "Created process flows, mockups, roadmaps, and implementation plans to clarify scope, dependencies, and delivery options."
             ],
             "resume": true
         },
         {
             "name": "Computer Associates (CA Technologies)",
-            "position": "Director / Senior Manager - ARCserve Software Engineering",
-            "url": "https://en.wikipedia.org/wiki/CA_Technologies",
-            "startDate": "2003-04-01",
+            "position": "Director / Senior Manager, ARCserve Software Engineering",
+            "url": "https://www.arcserve.com/",
+            "startDate": "2005-05-01",
             "endDate": "2013-05-30",
             "highlights": [
-                "Built a 17-year career at CA Technologies progressing from technical support to software development, engineering management, and ultimately senior leadership roles within the ARCserve organization.",
-                "Developed deep expertise in enterprise backup, disaster recovery, replication, and high-availability software while supporting organizations ranging from SMBs to large enterprises.",
-                "Earned opportunities to transition into software development through demonstrated technical aptitude, designing and developing high-performance Win32 and C-based software components for business-critical backup and recovery solutions.",
-                "Led globally distributed engineering teams responsible for delivering enterprise backup, recovery, and disaster recovery software used by organizations worldwide.",
-                "Directed engineering planning, architecture discussions, release coordination, resource allocation, and quality initiatives across multiple product lines and releases.",
-                "Partnered closely with product management, QA, support organizations, and executive leadership to align engineering priorities with customer needs and business objectives.",
-                "Applied a strong technical foundation to mentor engineers, technical leads, and managers while helping establish development standards, peer-review practices, and engineering best practices that improved product quality and team effectiveness.",
-                "Contributed to product strategy, roadmap planning, risk management, and organizational decision-making while balancing customer requirements, technical debt, and business priorities.",
-                "Successfully navigated multiple phases of organizational growth, product evolution, and operational change while helping teams deliver reliable software and support long-term business objectives."
+                "Led globally distributed engineering teams across the U.S., Beijing, and Hyderabad, coordinating technical direction and delivery across locations.",
+                "Directed engineering planning, architecture discussions, release coordination, resource allocation, and quality initiatives for enterprise backup and recovery products.",
+                "Established peer code-review practices and engineering standards that improved code quality, consistency, and knowledge sharing.",
+                "Partnered with product management, QA, support, sales, and executive stakeholders to align engineering priorities with customer and business needs.",
+                "Mentored engineers and technical leads, and delivered technical training to support and sales teams."
             ],
             "resume": true
+        },
+        {
+            "name": "Computer Associates (CA Technologies)",
+            "position": "Senior Software Engineer / Team Lead, ARCserve",
+            "url": "https://www.arcserve.com/",
+            "startDate": "2003-04-01",
+            "endDate": "2005-04-30",
+            "highlights": [
+                "Developed C and Win32 software components for enterprise backup and recovery products.",
+                "Implemented and supported SCSI-based tape drive and library integrations, focusing on device reliability and data movement.",
+                "Worked with QA and hardware teams to diagnose integration issues and validate device compatibility."
+            ],
+            "resume": true
+        },
+        {
+            "name": "Computer Associates / ARCserve",
+            "position": "Software Engineer",
+            "url": "https://www.arcserve.com/",
+            "startDate": "1999-12-01",
+            "endDate": "2003-05-01",
+            "highlights": [
+                "Developed and supported ARCserve features involving storage devices, tape libraries, and SAN environments.",
+                "Maintained hardware test environments and partnered with device certification teams to validate integrations."
+            ],
+            "resume": false
         }
     ],
     "education": [
@@ -401,7 +427,7 @@
                 "blade"
             ],
             "images": [],
-            "description": "PCH was developing a site to collect user information through surveys. I wasn\u2019t involved from the start, but I was brought in to help get the project back on track. The frontend was being handled by two junior developers who were receiving tasks from the backend team but struggling to meet deadlines. After assessing the challenges, I worked closely with them to improve their workflow. We implemented daily touch-point meetings to address roadblocks in real-time and introduced structured code reviews to ensure their work was QA-ready. These changes helped streamline development, and we successfully delivered the site on time with high quality.",
+            "description": "PCH was developing a site to collect user information through surveys. I wasn’t involved from the start, but I was brought in to help get the project back on track. The frontend was being handled by two junior developers who were receiving tasks from the backend team but struggling to meet deadlines. After assessing the challenges, I worked closely with them to improve their workflow. We implemented daily touch-point meetings to address roadblocks in real-time and introduced structured code reviews to ensure their work was QA-ready. These changes helped streamline development, and we successfully delivered the site on time with high quality.",
             "highlights": [
                 "Through pair programming and design discussions we were able to workout a plan on ho to deliver the outstanding features that were needed to get the site out the door.",
                 "Using Storybook I was able to setup their components so they could mock the data sent to the components and see how they would look without a dependency on the backend team."
