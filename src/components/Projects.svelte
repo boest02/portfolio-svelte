@@ -56,7 +56,10 @@
 
     $: featuredProjects = displayData.filter(project => featuredNames.has(project.name));
     $: additionalProjects = displayData.filter(project =>
-        !featuredNames.has(project.name) && String(project.type || '').startsWith('Work Project')
+        !featuredNames.has(project.name) && (
+            String(project.type || '').startsWith('Work Project') ||
+            String(project.type || '').startsWith('Portfolio Project')
+        )
     );
     $: personalProjects = displayData.filter(project =>
         String(project.type || '').startsWith('Side Project') || String(project.type || '').startsWith('Learning')
