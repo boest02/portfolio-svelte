@@ -6,14 +6,23 @@
   import Skills from "../components/Skills.svelte";
   import Summary from "../components/Summary.svelte";
 
-  import { type resume } from "../ts/resume";
+  const initialType = getContext<string>("resumeType") || "dev";
+  const resumeFiles: Record<string, string> = getContext("resumeFiles");
+  const resumeLabels: Record<string, string> = getContext("resumeLabels");
 
-  let resumeType: string = "dev";
-  let resumeConsolidated: boolean = true;
+  let resumeType = initialType;
+  let resumeConsolidated = true;
 
-  const resumeFiles: { [key: string]: string } = getContext("resumeFiles");
+  $: fetchJson = fetch(`/${resumeFiles[resumeType]}`).then((res) => {
+    if (!res.ok) throw new Error(`Unable to load resume (${res.status})`);
+    return res.json();
+  });
 
-  $: fetchJson = fetch(resumeFiles[resumeType]).then((res) => res.json());
+  function updateResumeUrl() {
+    const nextUrl = new URL(window.location.href);
+    nextUrl.searchParams.set("type", resumeType);
+    window.history.replaceState({}, "", nextUrl);
+  }
 
   document.body.setAttribute("data-page-name", "resume");
 </script>
@@ -30,19 +39,14 @@
   <div class="tool-bar">
     <div class="resume-type">
       <label for="resume-type">View Me As...</label>
-      <select id="resume-type" bind:value={resumeType}>
-        <option value="dev">Full-Stack Developer</option>
-        <option value="ba">Technical PM & BA</option>
-        <option value="hardware">Systems Engineer</option>
-        <option value="sales">Sales Engineer</option>
+      <select id="resume-type" bind:value={resumeType} on:change={updateResumeUrl}>
+        {#each Object.keys(resumeFiles) as key}
+          <option value={key}>{resumeLabels[key] || key}</option>
+        {/each}
       </select>
-      <label
-        >Company Consolidation:
-        <input
-          type="checkbox"
-          id="consolidated"
-          bind:checked={resumeConsolidated}
-        />
+      <label class="consolidation-label">
+        Company Consolidation:
+        <input type="checkbox" id="consolidated" bind:checked={resumeConsolidated} />
       </label>
     </div>
     <button on:click={() => window.print()}>Print Me</button>
@@ -53,11 +57,11 @@
   {:then resume}
     <Outline type="resume" basics={resume.basics} />
     <Summary summary={resume.basics.res_summary} title={resume.basics.label} />
-    <Skills data={resume.skills} />
-    <Experience data={resume.work} consolidated={resumeConsolidated} />
-    <Education data={[resume.education[0]]} />
+    <Skills data={resume.skills || []} />
+    <Experience data={resume.work || []} consolidated={resumeConsolidated} />
+    <Education data={resume.education?.length ? [resume.education[0]] : []} />
   {:catch error}
-    error
+    <p role="alert">{error.message || "Unable to load resume."}</p>
   {/await}
 </div>
 
@@ -83,6 +87,7 @@
         align-items: center;
         gap: 10px;
       }
+
       label {
         font-weight: bold;
       }
@@ -113,17 +118,24 @@
       }
     }
 
-    @media only screen and (max-width: 480px) {
-      padding: 35px 10px;
-      margin: 10px;
+    @media only screen and (max-width: 700px) {
+      padding: 55px 20px;
+
       .tool-bar {
-        top: 20px;
+        top: 0;
         margin-bottom: 20px;
         flex-direction: column;
-        justify-content: center;
+        align-items: stretch;
+
         .resume-type {
           flex-direction: column;
-          justify-content: center;
+          align-items: stretch;
+        }
+
+        .consolidation-label {
+          display: flex;
+          gap: 8px;
+          align-items: center;
         }
       }
     }
