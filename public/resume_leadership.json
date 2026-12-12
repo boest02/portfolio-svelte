@@ -700,7 +700,9 @@
         "Included a live example control that advances the progress state, demonstrating how the component can respond to application events."
       ],
       "images": [],
-      "start": "2024"
+      "start": "2024",
+      "demoUrl": "/portfolio#progress-tracker",
+      "demoLabel": "View live demo"
     },
     {
       "name": "Reusable Contextual Tooltip Component",
@@ -724,7 +726,9 @@
         "Provided backdrop and close-icon dismissal behavior for a focused, self-contained interaction."
       ],
       "images": [],
-      "start": "2024"
+      "start": "2024",
+      "demoUrl": "/portfolio#contextual-tooltips",
+      "demoLabel": "View live demo"
     },
     {
       "name": "iFrame Service",
