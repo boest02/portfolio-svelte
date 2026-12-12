@@ -4,18 +4,18 @@
   export let data: any[] = [];
   export let consolidated: boolean = true;
 
-  let sliceCount: number = 5;
-
   const consolidateByCompany = (jobs: any[]) =>
-    jobs.reduce((acc, job) => {
-      acc[job.name] =
-        acc[job.name] === undefined ? [job] : [...acc[job.name], job];
+    jobs.reduce((acc: Record<string, any[]>, job) => {
+      acc[job.name] = acc[job.name]
+        ? [...acc[job.name], job]
+        : [job];
       return acc;
-    }, []);
+    }, {});
 
+  // Keep all roles visible in either mode. Consolidation only changes grouping.
   $: experienceList = consolidated
-    ? consolidateByCompany(data.slice(0, sliceCount))
-    : data.slice(0, sliceCount);
+    ? consolidateByCompany(data)
+    : data;
 </script>
 
 <section class="experience-wrapper block">

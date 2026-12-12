@@ -11,60 +11,39 @@
 
   export let url = "";
 
+  // Keep the public resume selector focused on the three primary versions.
+  const resumeFiles: Record<string, string> = {
+    dev: "resume_dev.json",
+    leadership: "resume_leadership.json",
+    ai: "resume_ai.json",
+  };
+
+  const resumeLabels: Record<string, string> = {
+    dev: "Software Engineering",
+    leadership: "Technical Leadership",
+    ai: "AI & Automation",
+  };
+
   const urlParams = new URLSearchParams(window.location.search);
-  const resType = urlParams.get("type") || "dev";
+  const requestedType = urlParams.get("type") || "dev";
+  const resType = resumeFiles[requestedType] ? requestedType : "dev";
   const page = urlParams.get("page") || "";
   const post = urlParams.get("post") || "";
 
   setContext("resumeType", resType);
-
-  let resumeFiles = {
-    dev: "resume_dev.json",
-    hardware: "resume_hw.json",
-    ba: "business_analyst.json",
-    sales: "resume_sales.json",
-  };
-
   setContext("resumeFiles", resumeFiles);
+  setContext("resumeLabels", resumeLabels);
 
   const links = [
-    {
-      path: "/",
-      component: Home,
-      name: "Home",
-    },
-    {
-      path: "/resume",
-      component: Resume,
-      name: "Resume",
-    },
-    {
-      path: "/career",
-      component: Career,
-      name: "Career",
-    },
-    {
-      path: "/contact",
-      component: Contact,
-      name: "Contact",
-      hide: true
-    },
-    {
-      path: "/portfolio",
-      component: Portfolio,
-      name: "Portfolio",
-    },
-    {
-      path: "/blog",
-      component: Blog,
-      name: "Blog",
-    },
+    { path: "/", component: Home, name: "Home" },
+    { path: "/resume", component: Resume, name: "Resume" },
+    { path: "/career", component: Career, name: "Career" },
+    { path: "/contact", component: Contact, name: "Contact", hide: true },
+    { path: "/portfolio", component: Portfolio, name: "Portfolio" },
+    { path: "/blog", component: Blog, name: "Blog" },
   ];
 
-  console.log("parse url:", window.location.pathname.split("/"));
-
-  console.log(`\\${page}`);
-  if (page) navigate(post ? `\\${page}?post=${post}` : `\\${page}`);
+  if (page) navigate(post ? `/${page}?post=${post}` : `/${page}`);
 </script>
 
 <Router {url}>

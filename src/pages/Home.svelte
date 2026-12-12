@@ -17,12 +17,10 @@
   const resumeType = getContext<string>("resumeType");
   const resumeFiles = getContext<ResumeFiles>("resumeFiles");
 
-  let fetchJson = fetch(resumeFiles[resumeType])
-    .then((res) => res.json())
-    .then((jsn) => {
-      console.log("JSON:", jsn);
-      return jsn;
-    });
+  let fetchJson = fetch(`/${resumeFiles[resumeType]}`).then((res) => {
+    if (!res.ok) throw new Error(`Unable to load resume (${res.status})`);
+    return res.json();
+  });
 
   document.body.setAttribute("data-page-name", "home");
 </script>
@@ -46,12 +44,12 @@
       homeLook={true}
     />
 
-    {#if resume.projects.length}
+    {#if resume.projects?.length}
       <Projects data={resume.projects} />
     {/if}
 
   {:catch error}
-    {error}
+    <p role="alert">{error.message || "Unable to load resume."}</p>
   {/await}
 </div>
 

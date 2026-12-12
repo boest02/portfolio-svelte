@@ -1,8 +1,8 @@
-# Redirects from what the browser requests to what we serve
+# Redirect legacy page URLs to the single-page app
 /resume                /?page=resume
 /portfolio             /?page=portfolio
 /career                /?page=career
-/contact               /?page=contact 
-/blog/*/               /?page=blog&post=:splat
+/contact               /?page=contact
 
-
+# Blog post permalinks, with or without a trailing slash
+/blog/*                /?page=blog&post=:splat 200

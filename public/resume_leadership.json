@@ -1,0 +1,761 @@
+{
+  "basics": {
+    "name": "Stephen L Boettcher",
+    "label": "Technical Lead | Engineering Leadership | Developer Productivity",
+    "image": "/src/images/Me.JPG",
+    "email": "boest02@gmail.com",
+    "phone": "516-220-4640",
+    "portfolio_url": "sboettcher.com",
+    "linkedin_url": "linkedin.com/in/stephenboettcher",
+    "github_url": "github.com/boest02",
+    "res_summary": [
+      "Technology and engineering leader with 25+ years of experience guiding software development, improving delivery practices, and building enterprise and customer-facing products. Combines a strong technical foundation with experience directing distributed engineering teams, leading front-end initiatives, mentoring developers, and aligning engineering work with business priorities.",
+      "Earlier leadership roles at CA Technologies included directing globally distributed ARCserve engineering teams across the U.S., Beijing, and Hyderabad, coordinating technical direction, release planning, quality, and execution. At Publishers Clearing House, led front-end development across a portfolio of more than 15 properties and helped establish reusable architecture and consistent engineering practices.",
+      "More recently at Optimum, has helped strengthen team execution through expanded automated testing, review-first development practices, production visibility, and carefully governed AI-assisted workflows. Brings a collaborative, hands-on leadership style grounded in clear priorities, engineering standards, continuous improvement, and dependable delivery."
+    ],
+    "home_summary": [
+      "I'm a technology professional with 25+ years of experience spanning hands-on software development, engineering leadership, business analysis, and enterprise systems. I've built customer-facing web applications, led globally distributed engineering teams, helped guide Agile delivery, and worked across technical and business groups to turn complex needs into practical solutions.",
+      "I'm interested in several related kinds of roles: Senior or Lead Front-End / Full-Stack Engineer, where I can build and modernize great software; Technical Lead or Engineering Manager, where I can mentor developers and improve how teams deliver; Technical Program Manager, Product Owner, Business Analyst, or Scrum Master, where I can connect business goals with clear requirements and execution; and AI & Automation Engineer, where I can apply my engineering background to useful, controlled automation. I'm also open to Solutions or Sales Engineering roles that benefit from someone who can understand the technology, communicate its value, and connect it to customer needs.",
+      "That range comes from a career that has moved between coding, architecture, team leadership, requirements, delivery, and customer-facing problem solving. Whether I'm building a solution, helping a team work through a challenge, or explaining how technology can address a business need, I bring both technical depth and a practical, collaborative approach."
+    ],
+    "summary": "",
+    "location": {
+      "city": "Floral Park",
+      "countryCode": "US",
+      "region": "New York",
+      "postalCode": "11001"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "boest02",
+        "url": "https://www.linkedin.com/in/stephenboettcher/",
+        "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7PAYCRc3WD7kGgYDf1ZyIBHCIPLOD4v1wpg&s"
+      },
+      {
+        "network": "GitHub",
+        "username": "boest02",
+        "url": "https://github.com/boest02",
+        "icon": "https://cdn-icons-png.flaticon.com/512/25/25231.png"
+      },
+      {
+        "network": "CodePen",
+        "username": "boest02",
+        "url": "https://codepen.io/boest02",
+        "icon": "https://cdn.iconscout.com/icon/free/png-256/free-codepen-icon-download-in-svg-png-gif-file-formats--behance-logo-delicious-social-media-technology-development-pack-user-interface-icons-6700108.png?f=webp&w=256"
+      },
+      {
+        "network": "JSFiddle",
+        "username": "boest02",
+        "url": "https://jsfiddle.net/u/boest02/fiddles/",
+        "icon": "https://pbs.twimg.com/profile_images/1832018871382872064/wxvfa5pU_400x400.jpg"
+      }
+    ]
+  },
+  "OpenSource": [
+    {
+      "name": "Open Source Contributions",
+      "position": "",
+      "highlights": [
+        "Contributed UI enhancements to an open source JavaScript project, implementing new filter operators and improving the client-side filtering architecture in a React application."
+      ]
+    }
+  ],
+  "work": [
+    {
+      "name": "Optimum",
+      "position": "Frontend UI Software Development Engineer II",
+      "url": "",
+      "startDate": "2026-01-01",
+      "endDate": "",
+      "highlights": [
+        "Developed customer-facing applications with Svelte, SvelteKit, and TypeScript, partnering with product, UX, and backend engineering.",
+        "Expanded frontend automated testing from approximately 1% to approximately 85% coverage, building thousands of Vitest and Playwright tests and strengthening the application's quality baseline.",
+        "Designed and operated 12 specialized AI agents for engineering research, root-cause analysis, build and test workflows, code review, production triage, ticketing, documentation, and scheduled automation, with human approval gates and no automated merges.",
+        "Built read-only MCP integrations that gave two engineering teams AI-assisted access to GCP application logs and build/deployment logs. Used these capabilities to investigate noisy production errors, including tracing a stream of approximately 70,000 daily errors to root cause.",
+        "Automated recurring engineering operations, including 15-minute production health checks with log-based triage and alerts, daily defect reporting, ticket and email digests, and AI review checks on merge requests before human review.",
+        "Authored 105 GitLab merge requests, 80 of which merged, and reviewed/approved 253 teammate merge requests that merged between mid-June and November 8, 2026. Helped establish a peer-review-first process supported by automated checks.",
+        "Led the migration of customer-facing address search from Google Places to Precisely, using provider abstraction, feature flags, and automatic Google failover to reduce deployment risk.",
+        "Contributed to ongoing security remediation by reviewing and prioritizing 118 open findings, coordinating dependency-related fixes, and tracking remediation progress with the engineering team.",
+        "Designed and built Merge Me, an AI-assisted GitLab review-queue application, using a structured cloud-agent workflow with numbered work items, branch-based pull requests, automated tests and screenshots, and mandatory human review; retained sole merge approval while using GitOps-based deployment."
+      ],
+      "summary": "Builds and improves customer-facing web applications with Svelte, SvelteKit, and TypeScript, while strengthening engineering quality through extensive automated testing, reliable integrations, and developer tooling. Also leads practical AI-assisted engineering and operational automation, including specialized agents, read-only MCP log integrations, production diagnostics, and the Merge Me GitLab review application, with human review and approval retained for consequential changes."
+    },
+    {
+      "name": "Freelance / Independent Projects",
+      "position": "Front-End Developer & Consultant",
+      "url": "",
+      "startDate": "2025-04-25",
+      "endDate": "",
+      "highlights": [
+        "Design and build modern websites and web applications using Svelte, React, Next.js, Astro, and TypeScript for both personal and client projects.",
+        "Focus on responsive design, accessibility, SEO, and component-driven architecture to create maintainable and user-friendly experiences.",
+        "Implement CI/CD pipelines using GitHub Actions and Netlify to streamline deployment and content updates.",
+        "Deploy and host portfolio, blog, and client websites using Netlify, leveraging its build automation, preview environments, and integrated hosting platform.",
+        "Explore emerging technologies and AI-assisted development workflows through personal projects and technical experimentation."
+      ],
+      "resume": true,
+      "summary": "Develops modern websites and web applications for independent and client projects, using Svelte, React, Next.js, Astro, and TypeScript. Focuses on responsive design, accessibility, SEO, maintainable component architecture, and streamlined delivery through GitHub Actions and Netlify."
+    },
+    {
+      "name": "Publishers Clearing House",
+      "position": "Lead Front-End Developer",
+      "url": "https://info.pch.com/",
+      "startDate": "2019-08-01",
+      "endDate": "2025-04-24",
+      "highlights": [
+        "Led development of reusable front-end architecture and configurable components supporting multiple high-traffic websites across the PCH ecosystem.",
+        "Led the Weekly Grand Prize website redesign, contributing to a 20% increase in organic traffic through improved user experience, accessibility, and SEO.",
+        "Designed shared navigation and UI patterns adopted across more than 15 PCH properties, improving consistency and user journeys.",
+        "Created a reusable tooltip component that generated more than 1,500 positive user feedback responses in its first month.",
+        "Partnered with product, design, QA, and engineering teams to translate business needs into maintainable solutions, and mentored developers through code reviews and technical guidance."
+      ],
+      "resume": true,
+      "summary": "Led front-end development across a portfolio of high-traffic PCH websites, creating reusable architecture and shared UI patterns adopted across more than 15 properties. Delivered user-facing improvements including the Weekly Grand Prize redesign, which contributed to a 20% increase in organic traffic, while mentoring developers and partnering across product, design, QA, and engineering."
+    },
+    {
+      "name": "Publishers Clearing House",
+      "position": "Front-End Developer",
+      "url": "https://info.pch.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2019-07-30",
+      "highlights": [
+        "Built a configurable communication module for targeted user messaging and personalized experiences.",
+        "Developed interactive features for customer-facing gaming and content experiences, working with product, QA, and creative teams.",
+        "Collaborated in Agile delivery, contributing to story estimation, implementation, testing, and iterative improvements."
+      ],
+      "resume": true,
+      "summary": "Built interactive front-end features for PCH gaming and content experiences, including configurable communication and personalized messaging components. Worked closely with product, QA, and creative teams in an Agile environment to deliver, test, and refine customer-facing functionality."
+    },
+    {
+      "name": "Publishers Clearing House",
+      "position": "Senior Business Analyst / Scrum Master",
+      "url": "https://info.pch.com/",
+      "startDate": "2013-11-01",
+      "endDate": "2018-07-30",
+      "highlights": [
+        "Led discovery and requirements gathering for cross-functional software initiatives, translating business needs into user stories, functional specifications, and acceptance criteria.",
+        "Served as Scrum Master for multiple Agile teams, facilitating planning, standups, backlog refinement, retrospectives, and stakeholder reviews.",
+        "Designed and helped deliver an internal Contest Tracking System supporting prize tracking, drawings, and winner fulfillment.",
+        "Coordinated delivery across business stakeholders, engineering, QA, database teams, and third-party vendors, including integrations with legacy systems.",
+        "Created process flows, mockups, roadmaps, and implementation plans to clarify scope, dependencies, and delivery options."
+      ],
+      "resume": true,
+      "summary": "Connected business stakeholders and technical teams by leading requirements discovery, translating needs into user stories and acceptance criteria, and coordinating cross-functional delivery. Served as Scrum Master for multiple Agile teams and helped deliver internal systems, process improvements, and integrations involving engineering, QA, database teams, and external vendors."
+    },
+    {
+      "name": "Computer Associates (CA Technologies)",
+      "position": "Director / Senior Manager, ARCserve Software Engineering",
+      "url": "https://www.arcserve.com/",
+      "startDate": "2005-05-01",
+      "endDate": "2013-05-30",
+      "highlights": [
+        "Led globally distributed engineering teams across the U.S., Beijing, and Hyderabad, coordinating technical direction and delivery across locations.",
+        "Directed engineering planning, architecture discussions, release coordination, resource allocation, and quality initiatives for enterprise backup and recovery products.",
+        "Established peer code-review practices and engineering standards that improved code quality, consistency, and knowledge sharing.",
+        "Partnered with product management, QA, support, sales, and executive stakeholders to align engineering priorities with customer and business needs.",
+        "Mentored engineers and technical leads, and delivered technical training to support and sales teams."
+      ],
+      "resume": true,
+      "summary": "Led globally distributed engineering teams across the U.S., Beijing, and Hyderabad, overseeing technical direction, architecture, release coordination, resource planning, and product quality for enterprise backup and recovery software. Partnered with product, QA, support, sales, and executive stakeholders, while establishing engineering standards, peer review, and mentoring practices."
+    },
+    {
+      "name": "Computer Associates (CA Technologies)",
+      "position": "Senior Software Engineer / Team Lead, ARCserve",
+      "url": "https://www.arcserve.com/",
+      "startDate": "2003-04-01",
+      "endDate": "2005-04-30",
+      "highlights": [
+        "Developed C and Win32 software components for enterprise backup and recovery products.",
+        "Implemented and supported SCSI-based tape drive and library integrations, focusing on device reliability and data movement.",
+        "Worked with QA and hardware teams to diagnose integration issues and validate device compatibility."
+      ],
+      "resume": true,
+      "summary": "Developed C and Win32 components for enterprise backup and recovery products, with a focus on SCSI tape-drive and library integrations. Worked closely with QA and hardware teams to troubleshoot device-level issues and validate reliable product integrations."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Iona College",
+      "url": "https://www.iona.edu/",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "location": "New Rochelle, NY",
+      "startDate": "1989-09-01",
+      "endDate": "1991-06-01"
+    },
+    {
+      "institution": "St. John's University",
+      "url": "https://www.stjohns.edu/",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "location": "New York, NY",
+      "startDate": "1987-09-01",
+      "endDate": "1989-06-01"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Engineering Leadership",
+      "level": "Advanced",
+      "keywords": [
+        "Technical Team Leadership",
+        "Developer Mentorship",
+        "Technical Interviewing",
+        "Engineering Standards",
+        "Code Review & Quality",
+        "Work Prioritization",
+        "Blocker Removal",
+        "Cross-Functional Collaboration"
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "level": "Advanced",
+      "keywords": [
+        "Svelte / SvelteKit",
+        "JavaScript / TypeScript",
+        "React",
+        "HTML5 / CSS3",
+        "REST APIs",
+        "Front-End Architecture",
+        "System Integration",
+        "C / Win32"
+      ]
+    },
+    {
+      "name": "Quality & Delivery",
+      "level": "Advanced",
+      "keywords": [
+        "Vitest",
+        "Playwright",
+        "Automated Testing",
+        "Test Coverage Strategy",
+        "GitLab CI/CD",
+        "Peer Review Processes",
+        "Security Remediation",
+        "Release Quality"
+      ]
+    },
+    {
+      "name": "AI & Developer Productivity",
+      "level": "Advanced",
+      "keywords": [
+        "AI Agent Orchestration",
+        "LLM Workflow Automation",
+        "Model Context Protocol (MCP)",
+        "AI-Assisted Code Review",
+        "Production Triage Automation",
+        "Developer Productivity"
+      ]
+    },
+    {
+      "name": "Cloud & Operations",
+      "level": "Proficient",
+      "keywords": [
+        "GCP Logging",
+        "New Relic",
+        "Docker",
+        "Production Monitoring",
+        "Automated Health Checks",
+        "Build & Deployment Logs"
+      ]
+    },
+    {
+      "name": "Planning & Collaboration",
+      "level": "Advanced",
+      "keywords": [
+        "Agile / Scrum",
+        "Jira & Confluence",
+        "Backlog Refinement",
+        "Technical Planning",
+        "Stakeholder Communication",
+        "Figma"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Merge Me: GitLab Merge Request Review Board",
+      "type": "Work Project: AI-Assisted Developer Tool (Team Demonstration)",
+      "tech": [
+        "SvelteKit",
+        "Svelte 5",
+        "PostgreSQL",
+        "GitLab OAuth",
+        "GitLab REST API",
+        "Vitest",
+        "GitOps",
+        "AI-Assisted Development"
+      ],
+      "images": [
+        {
+          "alt": "Merge Me review board showing Ready for Review, In Review, Changes Requested, and Approved columns",
+          "url": "/images/merge-me/1-board-redacted.jpg"
+        },
+        {
+          "alt": "Merge Me searchable merge request list view",
+          "url": "/images/merge-me/2-list-redacted.jpg"
+        },
+        {
+          "alt": "Merge Me not-ready merge request search and filtering view",
+          "url": "/images/merge-me/3-not-ready-search-redacted.jpg"
+        }
+      ],
+      "description": "Designed and built Merge Me, a shared GitLab merge-request review queue for engineering teams at Optimum. It retrieves open merge requests from selected projects and presents them in a coordinated review workspace, making queue status, reviewer ownership, readiness, and merge blockers visible without navigating through individual GitLab pages. The application runs on Optimum's internal OBP platform, uses PostgreSQL, and is deployed through GitOps. The current build is being demonstrated to the engineering team for potential adoption.",
+      "highlights": [
+        "Built with SvelteKit and Svelte 5, backed by PostgreSQL and hosted on Optimum's internal OBP platform.",
+        "Implemented GitLab OAuth sign-in restricted to the organization's GitLab group.",
+        "Created a review Board with Ready for review, In review, Changes requested, and Approved columns, grouped by project and label.",
+        "Added reviewer workflows including I'll Review to claim a card, Release Ownership to return it to the queue, Move to... status changes, and maintainer-managed ownership.",
+        "Displayed review context on each card, including approvals, outstanding issues, commits behind, pipeline status, and merge blockers.",
+        "Added an alternate searchable List view and a separate Not Ready List with filtering and a Bring to Board action.",
+        "Implemented per-user settings for project selection, light/dark/automatic themes, and rebase warning thresholds.",
+        "Designed a rate-conscious GitLab REST API integration using one merge-request list request and one batched pipeline request per project, with caching. Avoided per-card requests and webhooks; the application does not write to GitLab.",
+        "Built a Vitest test suite with 927 tests passing on the latest build.",
+        "Used an AI-assisted build workflow combining Grok Bot and a cloud coding agent. Work is assigned numbered work items, developed on branches, and submitted as PRs with tests and screenshots. Every PR receives Stephen's review, and only Stephen merges.",
+        "Configured GitOps deployment so merges to the main branch trigger production deployment. Secrets are kept in environment configuration, Delinea, or encrypted database storage, never committed to Git."
+      ],
+      "url": "",
+      "start": "11-2026"
+    },
+    {
+      "name": "Front-End Testing & Coverage Initiative",
+      "type": "Work Project: Engineering Quality Improvement",
+      "tech": [
+        "Vitest",
+        "Svelte Testing Library",
+        "TypeScript",
+        "CI/CD",
+        "GitHub Actions",
+        "AI-Assisted Development"
+      ],
+      "images": [],
+      "description": "Spearheaded a front-end testing modernization effort focused on improving confidence, maintainability, and code quality across a large Svelte application. The existing test suite provided limited coverage and lacked a scalable testing strategy. The initiative introduced a structured testing architecture, improved coverage reporting, expanded automated testing, and integrated coverage metrics into the CI/CD process. AI-assisted development tools were leveraged to accelerate implementation and improve developer productivity throughout the effort.",
+      "highlights": [
+        "Evaluated the existing testing strategy and identified limitations preventing effective unit and DOM-based testing within the current project structure.",
+        "Designed a testing architecture that separated Node-based tests from DOM-based tests, allowing both approaches to coexist while maintaining reliable execution and reporting.",
+        "Expanded the automated test suite from approximately 40 tests to over 100 tests while improving overall code coverage and confidence in deployments.",
+        "Implemented and enhanced coverage reporting scripts, including support for excluding code owned by external teams and focusing metrics on code directly maintained by the development team.",
+        "Developed mechanisms for generating coverage metrics that could be consumed by CI/CD pipelines and enforced through minimum coverage thresholds.",
+        "Partnered with developers to promote testing best practices and establish a foundation for continued expansion of automated testing across the application.",
+        "Leveraged AI-assisted development tools to accelerate test creation, identify edge cases, improve test quality, and streamline implementation efforts.",
+        "Created a scalable framework for future quality initiatives while supporting ongoing efforts to increase test coverage and reduce production regressions."
+      ],
+      "url": "",
+      "start": "2026"
+    },
+    {
+      "name": "Address Search Modernization",
+      "type": "Work Project: Platform Integration",
+      "tech": [
+        "Svelte",
+        "SvelteKit",
+        "TypeScript",
+        "REST APIs",
+        "Google Places API",
+        "Precisely API"
+      ],
+      "images": [],
+      "description": "Led the migration of a customer-facing address search experience from the Google Places API to the Precisely Address Validation platform. The project required understanding an existing implementation, evaluating a new third-party API, navigating organizational processes around API key management and vendor onboarding, and designing a migration strategy that minimized risk to customer-facing workflows. The solution included feature-flag support for controlled rollout and a failover mechanism that automatically reverted to Google services if the new provider became unavailable.",
+      "highlights": [
+        "Reverse engineered and documented the existing Google-based address search implementation to fully understand customer workflows, dependencies, and integration points.",
+        "Researched and implemented the Precisely API platform, learning a new vendor ecosystem and adapting application architecture to support its address validation and search capabilities.",
+        "Collaborated with platform, security, and engineering teams to establish processes for API key management, configuration, and deployment within a new organizational environment.",
+        "Designed and implemented feature-flag support that enabled controlled rollout, testing, and rapid rollback of the new address search experience.",
+        "Developed a failover strategy that automatically reverted requests to the Google API in the event of provider outages or service disruptions, ensuring continued availability for customers.",
+        "Provided a foundation for future platform flexibility by abstracting provider-specific logic and reducing dependence on a single address validation vendor."
+      ],
+      "url": "",
+      "start": "07-2026"
+    },
+    {
+      "name": "Blog for a Poet",
+      "type": "Side Project: Website/Blog",
+      "tech": [
+        "Astro",
+        "Markdown",
+        "Static Site Generator"
+      ],
+      "images": [],
+      "description": "Worked with a poet to create a blog that would allow her to post her poetry and share it with the world.  The site was built using Next.js and Astro, allowing for a fast and responsive experience.  The site is hosted on Netlify and uses markdown files for the blog posts.",
+      "highlights": [
+        "Static site generator using Astro to create a fast and responsive blog.",
+        "Used markdown files for the blog posts, allowing for easy editing and management of content.",
+        "The site is hosted on Netlify, allowing for easy deployment and management of the site."
+      ],
+      "url": "",
+      "start": "08-2025"
+    },
+    {
+      "name": "Custom Bingo Card Generator",
+      "type": "Side Project: Website",
+      "tech": [
+        "Next.js",
+        "React",
+        "Typescript",
+        "Tailwind CSS",
+        "HTML5",
+        "app router",
+        "Gemini API"
+      ],
+      "images": [],
+      "description": "This project was developed through an interactive collaboration with Gemini AI. By iteratively prompting and refining ideas, I was able to define the core concept, refine the technical description, and identify key features, ultimately bringing the Custom Bingo Card Generator to life.",
+      "highlights": [
+        "AI-Powered Customization: Leverages the Gemini AI API to intelligently generate unique bingo card lists based on user-provided topics.",
+        "Canned topics also available, built using Gemini AI to generate a list of topics that can be used to create bingo cards and stored ina JSON file.",
+        "Dynamic Content Generation: Offers both a selection of pre-defined static topics from a JSON file and dynamic, on-demand content creation.",
+        "Modern & Responsive Stack: Built with Next.js and React, ensuring a fast, responsive, and seamless user experience across devices.",
+        "Intuitive User Experience: Designed for effortless creation of personalized bingo games for various purposes."
+      ],
+      "url": "https://github.com/boest02/bingo-cards",
+      "start": "05-2025"
+    },
+    {
+      "name": "PCH Surveys",
+      "type": "Work Project: Website",
+      "tech": [
+        "vue.js",
+        "storybook",
+        "laravel",
+        "php",
+        "blade"
+      ],
+      "images": [],
+      "description": "PCH was developing a site to collect user information through surveys. I wasn’t involved from the start, but I was brought in to help get the project back on track. The frontend was being handled by two junior developers who were receiving tasks from the backend team but struggling to meet deadlines. After assessing the challenges, I worked closely with them to improve their workflow. We implemented daily touch-point meetings to address roadblocks in real-time and introduced structured code reviews to ensure their work was QA-ready. These changes helped streamline development, and we successfully delivered the site on time with high quality.",
+      "highlights": [
+        "Through pair programming and design discussions we were able to workout a plan on ho to deliver the outstanding features that were needed to get the site out the door.",
+        "Using Storybook I was able to setup their components so they could mock the data sent to the components and see how they would look without a dependency on the backend team."
+      ],
+      "url": "",
+      "start": "2023"
+    },
+    {
+      "name": "Replace PCH's Info site...",
+      "type": "Work Project: Website",
+      "tech": [
+        "vue.js",
+        "nuxt.js",
+        "postcss",
+        "tailwindcss",
+        "eslint"
+      ],
+      "images": [],
+      "description": "The Publishers Clearing House 'Info' site was previously hosted on WordPress, but the costs outweighed its needs and update frequency. I was part of a team tasked with replacing it with a more cost-effective, maintainable static site. We built the new site using Nuxt.js, leveraging Vue.js to generate static HTML and CSS. Tailwind CSS was used for styling, ensuring a responsive design. The project was integrated into a CI/CD pipeline, automating builds and deployments to a staging environment for review before going live.",
+      "highlights": [
+        "Developed a static site using Nuxt.js, Vue.js, and Tailwind CSS.",
+        "Created a command line utility to create the boilerplate template for a Vue.js page.",
+        "Used GitLab Issues to manage the project, we created an issue for each of the pages we needed to convert from the old site and used GitLab to help generate the branches and track through the Issues tab.",
+        "The site is live here: <a target='_blank' href='https://info.pch.com'>https://info.pch.com</a>."
+      ],
+      "url": "",
+      "start": "2022"
+    },
+    {
+      "name": "Excel spreadsheet to JSON converter",
+      "type": "Work Project: Internal Tool",
+      "tech": [
+        "javascript",
+        "json",
+        "npm package",
+        "node.js"
+      ],
+      "images": [],
+      "description": "We had an internal site that let users enter a code that would be tied to an offer and it was an older system that they would receive a spreadsheet by email and then manually copy the new codes into the javascript file for this site.  So it was labor intensive and had to be done by a developer to not cause any issue if the user accidentally broke the javascript.  I create a command line utility they could usee to specify the  incoming excel file and this tool would parse the excel file and output a JSON file that could be used in the site.  This saved them a lot of time and effort and they were able to do it themselves.",
+      "highlights": [
+        "Found an NPM package that would help me load the excel file in a format that I could traverse like an object and from that pull out the data I needed and write to the JSON file",
+        "The command line was simple to use and would look something like this: 'node build/excelConverter.js -e 'codes/in/Spreadsheet.xlsx' -o 'codes/out/codes_out.json'"
+      ],
+      "url": "",
+      "start": "2020"
+    },
+    {
+      "name": "Fake-le Game",
+      "type": "Learning: React Project",
+      "tech": [
+        "react",
+        "typescript",
+        "html5",
+        "javascript",
+        "sass"
+      ],
+      "images": [],
+      "description": "This was a learning project I took an after seeing a video on a simulated React interview where they asked the interviewee to create a version of the popular game Wordle, built as a React app.  I created a React/Typescript project and built the game you can try <a target='_blank'  href='https://fake-le.netlify.app/'>here</a>. ",
+      "highlights": [
+        "Used an API that I found to get the words at https://random-word-api.herokuapp.com/word",
+        "Implemented features from the game as I went, still some items I'm looking to add."
+      ],
+      "url": "https://github.com/boest02/fake-le",
+      "start": "2025"
+    },
+    {
+      "name": "Stepped Registration",
+      "type": "Work Project: Website",
+      "tech": [
+        "svelte",
+        "typescript",
+        "sass",
+        "mocha",
+        "chai",
+        "markdown"
+      ],
+      "images": [
+        {
+          "alt": "Registration Form lightbox",
+          "url": "/images/screenshots/mpo-elevate-reg-form.png"
+        },
+        {
+          "alt": "Desktop Registration page",
+          "url": "/images/screenshots/mpo-reg-page.png"
+        },
+        {
+          "alt": "Mobile Registration page (responsive)",
+          "url": "/images/screenshots/mpo-reg-page-mobile.png"
+        }
+      ],
+      "description": "Developed an innovative registration system that transformed the traditional form-filling experience into a conversational journey. This Single Page Application utilized a component-based architecture to guide users through a natural, step-by-step account creation process. The system transformed standard data collection into an engaging, dialogue-like interaction that enhanced user experience while gathering necessary registration information.",
+      "highlights": [
+        "Innovated a versatile component library initially focused on user registration that evolved into a comprehensive system for creating diverse stepped user experiences across multiple applications",
+        "Engineered a robust backend integration system that dynamically generates page layouts and component configurations through structured JSON data, enabling flexible content management",
+        "Transformed static JSON configurations into a dynamic system supporting personalized user experiences based on user segments, significantly improving engagement and conversion rates",
+        "Developed fully tested, reusable components with comprehensive unit tests using Mocha and Chai, ensuring reliability and maintainability across the system",
+        "We setup a wiki that we could link to the Admin for reference as need and made this part of every new component we built.  This helped expand my markdown writing skills."
+      ],
+      "url": "",
+      "start": "2019"
+    },
+    {
+      "name": "Universal Navigation (8 sites)",
+      "type": "Work Project: Component",
+      "start": "03-2024",
+      "end": "05-2024",
+      "tech": [
+        "javascript",
+        "sass",
+        "npm package",
+        "Blade",
+        "laravel",
+        "composer package",
+        "php"
+      ],
+      "images": [],
+      "description": "Led the re-design of PCH's Universal Navigation bar that is used on 8 of the websites in the PCH umbrella. The navigation bar has multiple interactive areas so there was significant HTML markup, CSS styling and event driven Javascript.  We were given designs in Figma and we had multiple meetings to walkthrough how users will integrate and how web admins might configure, leading to us creating and sizing stories for the dev work needed to build it.",
+      "highlights": [
+        "We built a test site where we could stand up the Uninav on it's own to develop it and work on the different configurations to see how they rendered and functioned",
+        "Once it was functional and deployable we integrated it with one site at a time, addressing any conflicts or issues that we observed running it on that site"
+      ],
+      "url": ""
+    },
+    {
+      "name": "PCH Weekly Grand Prize Website",
+      "type": "Work Project: Website",
+      "start": "08-2023",
+      "end": "03-2024",
+      "tech": [
+        "blade",
+        "laravel",
+        "php",
+        "es6 classes",
+        "sass"
+      ],
+      "images": [
+        {
+          "alt": "PCH Weekly Grand Prize page",
+          "url": "/images/screenshots/rewards-pch-weekly-grand-prize.png"
+        },
+        {
+          "alt": "PCH Weekly Grand Prize page (orig figma)",
+          "url": "/images/screenshots/Weekly-Grand-Prize-Figma.png"
+        },
+        {
+          "alt": "The Prize Page",
+          "url": "/images/screenshots/rewards weekly-grand-prize_prize.png"
+        }
+      ],
+      "description": "Led the development of PCH's Weekly Grand Prize website, a strategic initiative to expand prize engagement to both registered and non-registered users. Implemented a dynamic prize showcase system that integrates with our internal Prize Tracking System to display current weekly offerings. Engineered a seamless user flow that intelligently handles both registered and anonymous users, directing new users through a streamlined registration process before returning them to claim their prize entry. Leveraged our existing component library to ensure consistency while optimizing for the unique requirements of prize promotion and user acquisition. The site successfully increased user engagement and registration rates while maintaining high performance and accessibility standards.",
+      "highlights": [
+        "Engineered a responsive, mobile-first design using Laravel components, vanilla JavaScript, and CSS, ensuring optimal user experience across all devices and screen sizes",
+        "Implemented comprehensive SEO optimizations including semantic HTML structure, meta tags, and structured data markup to improve search engine visibility",
+        "Achieved WCAG 2.1 AA compliance through careful attention to accessibility features including ARIA labels, keyboard navigation, screen reader compatibility, and sufficient color contrast ratios",
+        "Developed custom JavaScript modules for prize entry validation and user flow management without relying on heavy frameworks, resulting in faster page load times",
+        "Introduced a modular CSS architecture using BEM methodology and CSS custom properties to maintain consistent styling while enabling easy theme customization"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Realtime Ad Module System",
+      "type": "Work Project: Component",
+      "tech": [
+        "javascript",
+        "sass",
+        "blade components",
+        "iframe",
+        "kevel",
+        "rokt",
+        "adspostx"
+      ],
+      "images": [
+        {
+          "alt": "In-page placement with iframe",
+          "url": "/images/screenshots/in-page-placement.png"
+        },
+        {
+          "alt": "Lightbox with iframe",
+          "url": "/images/screenshots/light-box-placement.png"
+        },
+        {
+          "alt": "Lightbox with iframe adjusts to height",
+          "url": "/images/screenshots/light-box-smaller-placement.png"
+        },
+        {
+          "alt": "Iframe Service Diagram",
+          "url": "/images/screenshots/iFrame Service Diagram.png"
+        }
+      ],
+      "description": "Developed a sophisticated real-time ad delivery system that seamlessly integrates both third-party and internal advertisements without requiring page reloads. The system interfaces with Kevel (our internal ad server) to dynamically serve targeted content ranging from simple markup and images to complex interactive ads from providers like Rokt and AdsPostx. Built a robust architecture that efficiently queries the ad server and renders appropriate content within secure iframes, ensuring optimal performance and user experience while maintaining site stability.",
+      "highlights": [
+        "Engineered a responsive iframe service that dynamically monitors ad content dimensions and communicates with the parent page to seamlessly adjust layouts, preventing content jumps and ensuring smooth user experience",
+        "Developed a comprehensive JavaScript tracking library that captures and reports critical ad metrics including view-ability, engagement time, and click-through rates to optimize ad performance and ROI",
+        "Implemented an intelligent caching system that pre-loads upcoming ads to minimize latency and provide instant content transitions between ad displays"
+      ],
+      "url": "",
+      "start": "2022"
+    },
+    {
+      "name": "GA Event Tracking Service",
+      "type": "Work Project: Component",
+      "tech": [
+        "es6 classes",
+        "vite",
+        "vitest",
+        "ci/cd"
+      ],
+      "images": [],
+      "description": "Developed a robust Google Analytics Event Tracking Service that simplifies click event monitoring across web applications. The service utilizes a data attribute-based system to automatically detect and track user interactions, transforming specified HTML elements into trackable components. It seamlessly captures and transmits event data to Google Analytics, requiring minimal setup while providing comprehensive tracking capabilities. Built with modern tooling including Vite and Vitest, the service is thoroughly tested and optimized for easy integration into any JavaScript project.",
+      "highlights": [
+        "Implemented an intelligent redirect delay system that ensures accurate event tracking by waiting for analytics data transmission before page navigation",
+        "Engineered a sophisticated first-click tracking mechanism to prevent duplicate event submissions and maintain data accuracy",
+        "Established an automated CI/CD pipeline for seamless package versioning and distribution through NPM, ensuring reliable and consistent updates"
+      ],
+      "url": "",
+      "start": "2022"
+    },
+    {
+      "name": "Email Validation Tool",
+      "type": "Work Project: Internal Tool",
+      "tech": [
+        "html",
+        "css",
+        "javascript",
+        "regex"
+      ],
+      "images": [],
+      "description": "Developed an internal tool for the email team to validate email HTML by running it through a series of automated tests. The tool utilized regex patterns to identify positive or negative matches, ensuring email content adhered to required standards. This solution significantly increased the email team's productivity and reduced the risk of sending out broken or non-compliant emails.",
+      "highlights": [
+        "Allowed users to paste in or upload HTML and run it through the tests.",
+        "Added the ability for the Email team to add their own tests to the tool as needed."
+      ],
+      "url": "",
+      "start": "2018"
+    },
+    {
+      "name": "Teachers App",
+      "type": "Side Project: Website",
+      "tech": [
+        "blade",
+        "laravel",
+        "php",
+        "html",
+        "javascript",
+        "sass",
+        "mysql"
+      ],
+      "images": [],
+      "description": "Developed a comprehensive teacher's application for assisting in doing student evaluations.  The application allows teachers to create and manage student profiles and evaluations.  It also the teacher to create a bank of student evaluation comments that can be used and personalized for each evaluation.",
+      "highlights": [
+        "Created a student registration portion of the app to add students to the system.",
+        "Created a student evaluation portion of the app to allow teachers to create evaluations for students.",
+        "Created a bank of student evaluation comments that can be used and personalized for each evaluation.",
+        "Added support for drag and drop of banked comments into a student evaluation"
+      ],
+      "url": "",
+      "start": "2017"
+    },
+    {
+      "name": "Reactive Progress Tracker",
+      "type": "Portfolio Project: Reusable UI Component",
+      "tech": [
+        "Svelte",
+        "TypeScript",
+        "SCSS",
+        "CSS Animations",
+        "HTML"
+      ],
+      "description": "Built a reusable, reactive progress-tracking component that turns a sequence of steps into a visual journey. The component accepts a configurable list of steps, including labels and icons, along with a completion value, then updates the display as progress changes. Animated progress connectors and completion effects make the current stage and completed work easy to understand at a glance.",
+      "highlights": [
+        "Designed the component around a simple data-driven interface, accepting an array of step names and icons plus the number of completed steps.",
+        "Used Svelte reactivity so the visual state updates when the parent component changes the completion count.",
+        "Displayed each step as a status bubble, with completed states and connecting progress indicators.",
+        "Added CSS animations to show progress moving between steps and to provide a brief visual completion effect.",
+        "Included a live example control that advances the progress state, demonstrating how the component can respond to application events."
+      ],
+      "images": [],
+      "start": "2024",
+      "demoUrl": "/portfolio#progress-tracker",
+      "demoLabel": "View live demo"
+    },
+    {
+      "name": "Reusable Contextual Tooltip Component",
+      "type": "Portfolio Project: Reusable UI Component",
+      "tech": [
+        "TypeScript",
+        "Svelte",
+        "HTML",
+        "SCSS",
+        "DOM APIs",
+        "Responsive UI"
+      ],
+      "description": "Created a reusable contextual-help component that can wrap virtually any HTML content and attach an informational icon with a custom heading and tooltip body. The trigger, icon, title, placement preference, and tooltip content are configurable, allowing the same component to provide contextual explanations across different interfaces. The popup is aware of the trigger's page position, chooses an above-or-below placement based on available space, and manages its own dismissal behavior.",
+      "highlights": [
+        "Built a reusable wrapper with separate content slots for the element being enhanced and the tooltip body, allowing arbitrary HTML and rich content inside the popup.",
+        "Made the information icon, heading, and preferred display side configurable so the component can adapt to different UI contexts.",
+        "Calculated the trigger's position in the page and placed the tooltip above or below it depending on available vertical space.",
+        "Supported left- or right-side horizontal positioning relative to the trigger.",
+        "Repositioned the popup when the browser window changes size.",
+        "Added scroll-distance awareness so the tooltip closes when the user moves far enough away from the original trigger, keeping stale contextual help from remaining open.",
+        "Provided backdrop and close-icon dismissal behavior for a focused, self-contained interaction."
+      ],
+      "images": [],
+      "start": "2024",
+      "demoUrl": "/portfolio#contextual-tooltips",
+      "demoLabel": "View live demo"
+    },
+    {
+      "name": "iFrame Service",
+      "type": "Work Project: Component",
+      "start": "2022",
+      "tech": [
+        "JavaScript",
+        "ES6 Classes",
+        "HTML5",
+        "Cross-Window Messaging",
+        "Iframe Integration"
+      ],
+      "images": [
+        {
+          "alt": "iFrame Service architecture diagram",
+          "url": "/images/screenshots/iFrame Service Diagram.png"
+        }
+      ],
+      "description": "Built a reusable JavaScript service that coordinates communication between a parent page and registered third-party or internal iframes. The service listens for cross-window postMessage events from supported PCH iframe sources, identifies the originating iframe, and routes lifecycle and custom events to the appropriate handlers. It also updates the parent-page iframe height when embedded content reports a resize, allowing dynamic experiences to fit their content without a fixed-height frame.",
+      "highlights": [
+        "Registered and tracked multiple iframe elements by DOM id, attaching optional event callbacks to each iframe.",
+        "Used a single window message listener for all registered iframes, starting it when the first iframe is registered and removing it when the last is unregistered.",
+        "Handled ready, resize, and done lifecycle events, while routing unrecognized event types to custom callbacks for extensibility.",
+        "Resolved the target iframe using the message source and parent id, including a predefined iframe id for the pch.mpo source.",
+        "Adjusted iframe height from the dimensions reported by the embedded experience, with optional padding, so the parent page could accommodate changing content."
+      ],
+      "url": ""
+    }
+  ]
+}

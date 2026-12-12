@@ -12,15 +12,16 @@
     width: 100%;
 
     :global(h1) {
-      font-size: 1.4rem;
+      font-size: 1.8rem;
       font-weight: 600;
     }
 
     :global(h2) {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       font-weight: bolder;
-      margin-block: 20px 10px;
-      margin-inline: 2px;
+      font-style: italic;
+      margin-block: 28px 14px;
+      margin-inline: 6px;
     }
 
     :global(h3) {
@@ -69,6 +70,17 @@
       box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.2);
     }
 
+    :global(img[alt$="logo"]) {
+      display: inline-block;
+      width: 28px;
+      height: 28px;
+      max-width: none;
+      object-fit: contain;
+      vertical-align: middle;
+      margin: 0 8px 0 0;
+      box-shadow: none;
+    }
+
     :global(pre) {
       background-color: hsl(219.2deg 50.55% 7.9%);
       color: #fff;
@@ -107,11 +119,12 @@
     // mobile
     @media only screen and (max-width: 480px) {
       :global(h1) {
-        font-size: 1.1rem;
+        font-size: 1.4rem;
       }
 
       :global(h2) {
         font-size: 1rem;
+        margin-block: 24px 12px;
       }
 
       :global(h3) {
