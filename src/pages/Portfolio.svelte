@@ -1,7 +1,5 @@
 <script>
-    import Sites from "../components/Sites.svelte";
     import ProgressBubbles from "../components/ProgressBubbles.svelte";
-    import Choices from "../components/Choices.svelte";
 
     import ToolTip from "../components/ToolTip.svelte";
 
@@ -65,73 +63,37 @@
                 <h3>Custom Tooltips</h3>
             </summary>
             <div class="details-content">
-                <p style="margin: 0px 10px 20px;">Click one of the tooltip icons to see more info about the element associated with the tooltip. Can be used to add further info for users...</p>
-                <ToolTip logo="https://cdn-icons-png.flaticon.com/512/4412/4412363.png" position="left"
-                    header="Paragraph Info to Expand on...">
-                    <div slot="element" style="border: 1px solid #fff; border-radius: 10px; padding: 10px;">
-                        <p
-                            style="padding: 5px; font-weight: 600; font-family: 'Courier New', Courier, monospace; font-style: italic;">
-                            This is a paragraph that I can add a help icon to and on click will be able to show further
-                            info on the content in this paragraph</p>
-                    </div>
-                    <div slot="tip-content">
-                        <h3>Custom Tooltip</h3>
-                        <p style="max-width: 500px; margin: 10px auto;">Add any info you want with whatever markup is needed to expand on the element in the page that you want to add more context too...  You can provide an icon image to be used as the clickable tooltip and as the icon in this pop-up...</p>
-                        <p style="max-width: 500px;margin: 15px auto; padding: 5px; border-radius: 10px; outline: .5px solid goldenrod;">Note: This will be anchored to the tooltip icon on Desktop or appear as a centered modal on Mobile screens...</p>
-                    </div>
-                </ToolTip>
-                <div style="padding: 20px;"></div>
-                <div class="flex-wrapper">
-                    <ToolTip
-                        logo="https://e7.pngegg.com/pngimages/197/447/png-clipart-paw-dog-computer-icons-dog-animals-logo-thumbnail.png"
-                        position="right" header="Image Further Info">
-                        <div slot="element">
-                            <img class="info-test-image"
-                                src="https://img.freepik.com/premium-photo/cute-puppy-white-background-vector-illustration-cartoon-dog_1057-17943.jpg"
-                                alt="dog playing">
+                <p>Reusable contextual help that can be attached to text, controls, or other interface elements. The popup supports rich content, desktop positioning, and a centered mobile presentation.</p>
+
+                <div class="tooltip-examples">
+                    <ToolTip position="right" header="More about this feature">
+                        <div slot="element" class="tooltip-demo-card">
+                            <strong>Contextual help</strong>
+                            <span>Click the information icon to learn more.</span>
                         </div>
                         <div slot="tip-content">
-                            <div style="width: max(20vw, 100px); margin: 0px auto;">
-                                <p style="margin: 5px auto">This info tip can have any markup in it and it will position to the icon.. <span style="font-weight: 700;color: red;">Above</span> or <span style="font-weight: 700; color: green;">Below</span> the click area depending on how the screen is scrolled...</p>
-                                <p style="margin: 5px auto">It will appear on the <span style="font-weight: 700;">Left</span> or <span style="font-weight: 700;">Right</span> of the click area based on configuration</p>
-                            </div>
+                            <h3>Helpful details, right where they're needed</h3>
+                            <p>This component can display formatted text, links, lists, and other markup without sending the user away from the current task.</p>
+                            <ul>
+                                <li>Content is supplied through a Svelte slot.</li>
+                                <li>The popup is positioned relative to its trigger.</li>
+                                <li>On smaller screens, it can be presented as a centered modal.</li>
+                            </ul>
                         </div>
                     </ToolTip>
-                    <ToolTip
-                        logo="https://p1.hiclipart.com/preview/73/341/273/dev-c-plus-plus-icons-dev6-png-clipart.jpg"
-                        position="left" header="Image Further Info">
-                        <div slot="element">
-                            <div style="border: 3px solid magenta; border-radius: 10px; padding: 10px;">
-                                <img class="info-test-image"
-                                    src="https://static-00.iconduck.com/assets.00/web-developer-illustration-1004x1024-wcqgbag3.png"
-                                    alt="developer">
-                                <h2>Web Developer</h2>
-                            </div>
+
+                    <ToolTip position="left" header="A richer example">
+                        <div slot="element" class="tooltip-demo-card accent">
+                            <strong>Review status</strong>
+                            <span>Needs your attention</span>
                         </div>
                         <div slot="tip-content">
-                            <h3>Info about this dev picture</h3>
-                            <p>This will show on click of the icon and will close in three ways:</p>
-                            <ol style="margin: 10px 30px;">
-                                <li>Click 'X' to close</li>
-                                <li>Click behind to close</li>
-                                <li>Scroll page away from click area</li>
-                            </ol>
+                            <h3>Review status</h3>
+                            <p>Use contextual help to explain a status or action without crowding the main interface.</p>
+                            <p><strong>Example:</strong> A reviewer can see what is blocking approval and what to do next.</p>
                         </div>
                     </ToolTip>
                 </div>
-            </div>
-        </details>
-    </section>
-    <section class="pch-sites">
-        <details class="stuff">
-            <summary class="header">
-                <h3>Publishers Clearing House Sites</h3>
-            </summary>
-            <div class="details-content">
-                <p>These are some of the sites at PCH that I worked directly on in either building from scratch or
-                    adding
-                    new features to.</p>
-                <Sites />
             </div>
         </details>
     </section>
@@ -158,6 +120,31 @@
         margin-top: 40px;
         padding: 20px;
         min-height: 70vh;
+
+        .tooltip-examples {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-around;
+            gap: 30px;
+            padding: 20px 10px;
+
+            .tooltip-demo-card {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                min-width: 220px;
+                padding: 18px 22px;
+                border: 1px solid rgba(255,255,255,.65);
+                border-radius: 10px;
+                background: rgba(0,0,0,.2);
+                color: #fff;
+
+                strong { font-size: 1.05rem; }
+                span { font-size: .9rem; }
+                &.accent { border-left: 4px solid #ffa734; }
+            }
+        }
 
         .flex-wrapper {
             display: flex;
