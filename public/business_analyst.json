@@ -1,7 +1,7 @@
 {
     "basics": {
         "name": "Stephen L Boettcher",
-        "label": "Technical Project Manager / Senior Business Analyst",
+        "label": "Technical Project Manager | Senior Business Analyst",
         "image": "/src/images/Me.JPG",
         "email": "boest02@gmail.com",
         "phone": "516-220-4640",
@@ -9,9 +9,8 @@
         "linkedin_url": "linkedin.com/in/stephenboettcher",
         "github_url": "github.com/boest02",
         "res_summary": [
-            "Technical Project Manager and Senior Business Analyst with over a decade of experience leading agile teams and delivering high-impact software solutions. Adept at translating complex business workflows and technical requirements into clear, actionable, and testable user stories, ensuring development teams can efficiently implement features that align with business objectives. Proven success in bridging communication between stakeholders, product teams, and engineers to facilitate clarity, alignment, and predictable delivery.",
-            "Skilled in driving product strategy and defining functional specifications that support measurable business outcomes, including a 15% improvement in user retention and a 20% increase in organic traffic. Experienced in conducting discovery sessions, analyzing data, and modeling processes to identify opportunities for optimization and operational efficiency. Strong aptitude for balancing technical feasibility with business value, ensuring solutions are scalable, maintainable, and meet user needs.",
-            "Brings a solid foundation in programming principles and modern web development practices, enabling effective collaboration with engineering teams and informed decision-making throughout the software development lifecycle. Adept at fostering cross-functional collaboration, mentoring team members, and managing iterative delivery in fast-paced environments while maintaining focus on quality, accessibility, and end-user experience."
+            "Technology professional with 25+ years of experience spanning software engineering, business analysis, Agile delivery, and technical leadership. Experienced translating business objectives into clear requirements, delivery plans, and practical technical solutions, with the engineering background to work effectively with developers and evaluate implementation trade-offs.",
+            "Led cross-functional initiatives, facilitated Agile teams, clarified scope and priorities, coordinated dependencies, and improved engineering processes. Brings a combination of stakeholder communication, hands-on technical knowledge, and delivery ownership, with recent experience leading team workflows, quality initiatives, security remediation planning, and AI-enabled engineering improvements."
         ],
         "home_summary": [],
         "summary": "",
@@ -56,6 +55,22 @@
     },
     "work": [
         {
+            "name": "Optimum",
+            "position": "Frontend UI Software Development Engineer II",
+            "url": "",
+            "startDate": "2026-01-01",
+            "endDate": "",
+            "highlights": [
+                "Developed customer-facing applications with Svelte, SvelteKit, and TypeScript, partnering with product, UX, and backend engineering.",
+                "Expanded frontend automated testing from approximately 1% to approximately 85% coverage, building thousands of Vitest and Playwright tests and strengthening the application's quality baseline.",
+                "Designed and operated 12 specialized AI agents for engineering research, root-cause analysis, build and test workflows, code review, production triage, ticketing, documentation, and scheduled automation, with human approval gates and no automated merges.",
+                "Built read-only MCP integrations that gave two engineering teams AI-assisted access to GCP application logs and build/deployment logs. Used these capabilities to investigate noisy production errors, including tracing a stream of approximately 70,000 daily errors to root cause.",
+                "Automated recurring engineering operations, including 15-minute production health checks with log-based triage and alerts, daily defect reporting, ticket and email digests, and AI review checks on merge requests before human review.",
+                "Authored 105 GitLab merge requests, 80 of which merged, and reviewed/approved 253 teammate merge requests that merged between mid-June and November 8, 2026. Helped establish a peer-review-first process supported by automated checks.",
+                "Led the migration of customer-facing address search from Google Places to Precisely, using provider abstraction, feature flags, and automatic Google failover to reduce deployment risk."
+            ]
+        },
+        {
             "name": "Freelance / Independent Projects",
             "position": "Technical Project Manager / Business Analyst",
             "url": "",
@@ -77,9 +92,11 @@
             "startDate": "2019-08-01",
             "endDate": "2025-04-24",
             "highlights": [
-                "Collaborated with Product teams to analyze complex business requirements and translate them into user-focused features, contributing to a 20% increase in organic traffic.",
-                "Led frontend planning, refinement, and design alignment sessions to ensure all solutions met business objectives, UX standards, and long-term maintainability goals.",
-                "Coordinated acceptance testing and iterative feedback loops with QA and stakeholders to validate features and ensure they met critical business needs."
+                "Led development of reusable front-end architecture and configurable components supporting multiple high-traffic websites across the PCH ecosystem.",
+                "Led the Weekly Grand Prize website redesign, contributing to a 20% increase in organic traffic through improved user experience, accessibility, and SEO.",
+                "Designed shared navigation and UI patterns adopted across more than 15 PCH properties, improving consistency and user journeys.",
+                "Created a reusable tooltip component that generated more than 1,500 positive user feedback responses in its first month.",
+                "Partnered with product, design, QA, and engineering teams to translate business needs into maintainable solutions, and mentored developers through code reviews and technical guidance."
             ],
             "resume": true
         },
@@ -90,81 +107,54 @@
             "startDate": "2018-08-01",
             "endDate": "2019-07-30",
             "highlights": [
-                "Built and launched a customizable communication module that enabled targeted user messaging and drove significant improvements in engagement and conversion rates.",
-                "Collaborated cross-functionally to design and implement features that supported key business objectives in a fast-paced gaming environment.",
-                "Partnered with marketing analysts to implement tracking and analytics, producing insights that informed A/B testing and future campaign strategies."
+                "Built a configurable communication module for targeted user messaging and personalized experiences.",
+                "Developed interactive features for customer-facing gaming and content experiences, working with product, QA, and creative teams.",
+                "Collaborated in Agile delivery, contributing to story estimation, implementation, testing, and iterative improvements."
             ],
             "resume": true
         },
         {
             "name": "Publishers Clearing House",
-            "position": "Business Analyst / Scrum Master",
+            "position": "Senior Business Analyst / Scrum Master",
             "url": "https://info.pch.com/",
             "startDate": "2013-11-01",
             "endDate": "2018-07-30",
             "highlights": [
-                "Led discovery, requirements gathering, and documentation for major cross-departmental initiatives such as the Contest Tracking System, improving fulfillment workflows and compliance.",
-                "Served as Scrum Master for four Agile teams, managing sprint ceremonies, defining goals, tracking velocity, and conducting stakeholder demos to ensure predictable delivery.",
-                "Used data analysis to identify engagement drop-offs and influenced feature updates that improved retention by 15%.",
-                "Managed integrations with legacy systems and third-party platforms to improve data consistency, system communication, and operational efficiency.",
-                "Coordinated delivery with marketing, legal, and engineering teams to execute complex projects under tight deadlines."
+                "Led discovery and requirements gathering for cross-functional software initiatives, translating business needs into user stories, functional specifications, and acceptance criteria.",
+                "Served as Scrum Master for multiple Agile teams, facilitating planning, standups, backlog refinement, retrospectives, and stakeholder reviews.",
+                "Designed and helped deliver an internal Contest Tracking System supporting prize tracking, drawings, and winner fulfillment.",
+                "Coordinated delivery across business stakeholders, engineering, QA, database teams, and third-party vendors, including integrations with legacy systems.",
+                "Created process flows, mockups, roadmaps, and implementation plans to clarify scope, dependencies, and delivery options."
             ],
             "resume": true
         },
         {
-            "name": "Computer Associates",
-            "position": "Director / Senior Manager: ARCserve",
-            "url": "https://en.wikipedia.org/wiki/CA_Technologies",
-            "startDate": "2003-05-01",
+            "name": "Computer Associates (CA Technologies)",
+            "position": "Director / Senior Manager, ARCserve Software Engineering",
+            "url": "https://www.arcserve.com/",
+            "startDate": "2005-05-01",
             "endDate": "2013-05-30",
             "highlights": [
-                "Directed global software development initiatives within the ARCserve division, guiding projects from design through deployment for enterprise backup and device-integration products.",
-                "Led distributed engineering teams across multiple time zones (U.S., Beijing, Hyderabad), optimizing collaboration, productivity, and delivery efficiency.",
-                "Developed high-performance Win32 C components and implemented SCSI protocols for tape drives and libraries, improving system stability and data transfer reliability across SAN environments.",
-                "Implemented an organization-wide code peer review process, improving code quality, consistency, and cross-team knowledge sharing.",
-                "Produced detailed design documents, workflows, and technical specifications to ensure clarity, alignment, and successful delivery of complex projects.",
-                "Mentored engineering teams through design and implementation challenges, accelerating defect resolution and promoting architectural best practices.",
-                "Delivered technical training and enablement sessions for support and sales teams, resolving top customer concerns and improving field readiness."
+                "Led globally distributed engineering teams across the U.S., Beijing, and Hyderabad, coordinating technical direction and delivery across locations.",
+                "Directed engineering planning, architecture discussions, release coordination, resource allocation, and quality initiatives for enterprise backup and recovery products.",
+                "Established peer code-review practices and engineering standards that improved code quality, consistency, and knowledge sharing.",
+                "Partnered with product management, QA, support, sales, and executive stakeholders to align engineering priorities with customer and business needs.",
+                "Mentored engineers and technical leads, and delivered technical training to support and sales teams."
             ],
             "resume": true
         },
         {
-            "name": "Computer Associates",
-            "position": "Software Engineer",
-            "url": "https://en.wikipedia.org/wiki/CA_Technologies",
-            "startDate": "1999-12-01",
-            "endDate": "2003-05-01",
+            "name": "Computer Associates (CA Technologies)",
+            "position": "Senior Software Engineer / Team Lead, ARCserve",
+            "url": "https://www.arcserve.com/",
+            "startDate": "2003-04-01",
+            "endDate": "2005-04-30",
             "highlights": [
-                "Developed ARCserve features including SAN device sharing, tape drive encryption, and cluster failover handling.",
-                "Maintained the SAN lab and supported the device certification team by configuring and validating new hardware.",
-                "Implemented device support enhancements and resolved integration issues across the ARCserve ecosystem."
+                "Developed C and Win32 software components for enterprise backup and recovery products.",
+                "Implemented and supported SCSI-based tape drive and library integrations, focusing on device reliability and data movement.",
+                "Worked with QA and hardware teams to diagnose integration issues and validate device compatibility."
             ],
-            "resume": false
-        },
-        {
-            "name": "Computer Associates",
-            "position": "Maintenance Software Engineer",
-            "url": "https://en.wikipedia.org/wiki/CA_Technologies",
-            "startDate": "1999-05-01",
-            "endDate": "1999-12-01",
-            "highlights": [
-                "Diagnosed complex technical issues and collaborated with developers to produce patches and long-term fixes.",
-                "Worked directly with customers to troubleshoot critical problems and ensure fast resolution.",
-                "Published fixes and maintained documentation to prevent recurring issues."
-            ],
-            "resume": false
-        },
-        {
-            "name": "Computer Associates / Cheyenne Software",
-            "position": "Technical Support Representative",
-            "url": "https://en.wikipedia.org/wiki/Arcserve",
-            "startDate": "1996-02-01",
-            "endDate": "1997-04-01",
-            "highlights": [
-                "Provided technical phone support for ARCserve across Windows NT and Novell NetWare environments.",
-                "Escalated complex issues to Level 2 engineering when necessary to ensure fast and accurate resolution."
-            ],
-            "resume": false
+            "resume": true
         }
     ],
     "education": [
@@ -201,67 +191,80 @@
     ],
     "skills": [
         {
-            "name": "Core Competencies",
+            "name": "Program & Project Delivery",
             "level": "Advanced",
             "keywords": [
                 "Agile Delivery",
-                "Cross-Functional Collaboration",
-                "Product Strategy",
-                "Data Modeling",
-                "Workflow Optimization",
-                "Technical Communication"
-            ]
-        },
-        {
-            "name": "Project Management",
-            "level": "Advanced",
-            "keywords": [
-                "Agile & Scrum Practices",
-                "Backlog Management",
-                "Release Planning",
-                "Stakeholder Management",
-                "Metrics & Reporting",
+                "Scrum / Kanban",
+                "Sprint Planning & Facilitation",
+                "Backlog Refinement",
+                "Prioritization",
+                "Risk & Dependency Management",
+                "Release Coordination",
                 "Continuous Improvement"
             ]
         },
         {
             "name": "Business Analysis",
-            "level": "Proficient",
+            "level": "Advanced",
             "keywords": [
+                "Requirements Discovery",
                 "User Stories & Acceptance Criteria",
                 "Functional Specifications",
-                "Process Improvement",
+                "Process Mapping",
+                "Workflow Analysis",
                 "UAT & QA Collaboration",
-                "Data Analysis"
+                "Stakeholder Workshops"
             ]
         },
         {
-            "name": "Documentation & Communication",
-            "level": "Proficient",
+            "name": "Technical Leadership",
+            "level": "Advanced",
             "keywords": [
-                "Wireframes & Diagrams",
-                "Technical Writing",
-                "Executive Communication"
+                "Cross-Functional Team Leadership",
+                "Technical Mentorship",
+                "Interviewing & Evaluation",
+                "Code Review Practices",
+                "Engineering Process Improvement",
+                "Technical Decision Support"
             ]
         },
         {
             "name": "Technical Foundation",
-            "level": "Proficient",
+            "level": "Advanced",
             "keywords": [
-                "Programming Concepts",
-                "Data Modeling",
-                "Microservices Architecture",
-                "Version Control"
+                "Software Development Lifecycle",
+                "Web Application Architecture",
+                "APIs & Integrations",
+                "Svelte / SvelteKit",
+                "JavaScript / TypeScript",
+                "REST / JSON",
+                "Automated Testing"
             ]
         },
         {
             "name": "Tools & Platforms",
-            "level": "Expert",
+            "level": "Advanced",
             "keywords": [
-                "Jira & Confluence",
-                "Google Analytics",
-                "Figma & Lucidchart",
-                "MS Office Suite"
+                "Jira",
+                "Confluence",
+                "GitLab",
+                "GitHub",
+                "GCP Logging",
+                "New Relic",
+                "Figma",
+                "CI/CD"
+            ]
+        },
+        {
+            "name": "AI & Automation",
+            "level": "Advanced",
+            "keywords": [
+                "AI Workflow Design",
+                "AI Agent Orchestration",
+                "Model Context Protocol (MCP)",
+                "Engineering Workflow Automation",
+                "AI-Assisted Code Review"
             ]
         }
     ]
