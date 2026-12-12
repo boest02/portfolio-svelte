@@ -46,7 +46,7 @@
       homeLook={true}
     />
 
-    {#if resume.projects.length}
+    {#if resume.projects?.length}
       <Projects data={resume.projects} />
     {/if}
 
