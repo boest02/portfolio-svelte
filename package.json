@@ -7,7 +7,7 @@
     "dev": "npm run copy && npm run copy-blog && vite",
     "copy": "cp -v -f src//assets//* public//",
     "copy-blog": "cp -v -f blog//* public//blog//",
-    "build": "vite build && cp -v -f src//assets/* dist//",
+    "build": "npm run copy-blog && vite build && cp -v -f src//assets/* dist//",
     "preview": "vite preview",
     "check": "svelte-check --tsconfig .//tsconfig.json && tsc -p tsconfig.node.json"
   },
