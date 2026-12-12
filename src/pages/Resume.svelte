@@ -21,7 +21,7 @@
   function updateResumeUrl() {
     const nextUrl = new URL(window.location.href);
     nextUrl.searchParams.set("type", resumeType);
-    window.history.replaceState({}, "", nextUrl);
+    window.location.assign(nextUrl.toString());
   }
 
   document.body.setAttribute("data-page-name", "resume");
