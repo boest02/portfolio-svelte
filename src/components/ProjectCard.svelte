@@ -21,7 +21,7 @@
     <div class="name">{project.name}</div>
     <div class="type">{project.type}</div>
 
-    <div class="description">{teaserText(project.description)}</div>
+    <div class="description">{teaserText(project.description)}{#if project.demoUrl}<a class="demo-link" href={project.demoUrl}>{project.demoLabel || "View live demo"}</a>{/if}</div>
 
     <div class=" tech-wrapper">
         {#each project.tech as tech}
@@ -74,6 +74,14 @@
         .description {
             font-size: 95%;
             margin: 10px;
+
+            .demo-link {
+                display: inline-block;
+                margin-left: 8px;
+                color: rgb(28, 141, 164);
+                font-weight: 700;
+                text-decoration: underline;
+            }
         }
 
         .tech-wrapper {
