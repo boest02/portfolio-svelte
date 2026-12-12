@@ -342,7 +342,8 @@
                 "Developed a failover strategy that automatically reverted requests to the Google API in the event of provider outages or service disruptions, ensuring continued availability for customers.",
                 "Provided a foundation for future platform flexibility by abstracting provider-specific logic and reducing dependence on a single address validation vendor."
             ],
-            "url": ""
+            "url": "",
+            "start": "07-2026"
         },
         {
             "name": "Blog for a Poet",
