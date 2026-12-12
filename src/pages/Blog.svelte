@@ -6,7 +6,7 @@
 
   // Keep the newest article first so it is also the default blog post.
   const blogPosts: Post[] = [
-    { title: "AI Prompts Are the New Programming Language", fileName: "000004" },
+    { title: "Are AI Prompts the New Programming Language?", fileName: "000004" },
     { title: "CSS Nesting: When to Use It and When to Avoid It", fileName: "000003" },
     { title: "The Hidden Costs of Overloading Your Project with NPM Packages", fileName: "000002" },
     { title: "Vanilla CSS vs Tailwind CSS", fileName: "000001" },
