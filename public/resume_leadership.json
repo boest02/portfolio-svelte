@@ -322,7 +322,8 @@
                 "Leveraged AI-assisted development tools to accelerate test creation, identify edge cases, improve test quality, and streamline implementation efforts.",
                 "Created a scalable framework for future quality initiatives while supporting ongoing efforts to increase test coverage and reduce production regressions."
             ],
-            "url": ""
+            "url": "",
+            "start": "2026"
         },
         {
             "name": "Address Search Modernization",
@@ -363,7 +364,8 @@
                 "Used markdown files for the blog posts, allowing for easy editing and management of content.",
                 "The site is hosted on Netlify, allowing for easy deployment and management of the site."
             ],
-            "url": ""
+            "url": "",
+            "start": "08-2025"
         },
         {
             "name": "Custom Bingo Card Generator",
@@ -386,7 +388,8 @@
                 "Modern & Responsive Stack: Built with Next.js and React, ensuring a fast, responsive, and seamless user experience across devices.",
                 "Intuitive User Experience: Designed for effortless creation of personalized bingo games for various purposes."
             ],
-            "url": "https://github.com/boest02/bingo-cards"
+            "url": "https://github.com/boest02/bingo-cards",
+            "start": "05-2025"
         },
         {
             "name": "PCH Surveys",
@@ -404,7 +407,8 @@
                 "Through pair programming and design discussions we were able to workout a plan on ho to deliver the outstanding features that were needed to get the site out the door.",
                 "Using Storybook I was able to setup their components so they could mock the data sent to the components and see how they would look without a dependency on the backend team."
             ],
-            "url": ""
+            "url": "",
+            "start": "2023"
         },
         {
             "name": "Replace PCH's Info site...",
@@ -424,7 +428,8 @@
                 "Used GitLab Issues to manage the project, we created an issue for each of the pages we needed to convert from the old site and used GitLab to help generate the branches and track through the Issues tab.",
                 "The site is live here: <a target='_blank' href='https://info.pch.com'>https://info.pch.com</a>."
             ],
-            "url": ""
+            "url": "",
+            "start": "2022"
         },
         {
             "name": "Excel spreadsheet to JSON converter",
@@ -441,7 +446,8 @@
                 "Found an NPM package that would help me load the excel file in a format that I could traverse like an object and from that pull out the data I needed and write to the JSON file",
                 "The command line was simple to use and would look something like this: 'node build/excelConverter.js -e 'codes/in/Spreadsheet.xlsx' -o 'codes/out/codes_out.json'"
             ],
-            "url": ""
+            "url": "",
+            "start": "2020"
         },
         {
             "name": "Fake-le Game",
@@ -459,7 +465,8 @@
                 "Used an API that I found to get the words at https://random-word-api.herokuapp.com/word",
                 "Implemented features from the game as I went, still some items I'm looking to add."
             ],
-            "url": "https://github.com/boest02/fake-le"
+            "url": "https://github.com/boest02/fake-le",
+            "start": "2025"
         },
         {
             "name": "Stepped Registration",
@@ -494,7 +501,8 @@
                 "Developed fully tested, reusable components with comprehensive unit tests using Mocha and Chai, ensuring reliability and maintainability across the system",
                 "We setup a wiki that we could link to the Admin for reference as need and made this part of every new component we built.  This helped expand my markdown writing skills."
             ],
-            "url": ""
+            "url": "",
+            "start": "2019"
         },
         {
             "name": "Universal Navigation (8 sites)",
@@ -590,7 +598,8 @@
                 "Developed a comprehensive JavaScript tracking library that captures and reports critical ad metrics including view-ability, engagement time, and click-through rates to optimize ad performance and ROI",
                 "Implemented an intelligent caching system that pre-loads upcoming ads to minimize latency and provide instant content transitions between ad displays"
             ],
-            "url": ""
+            "url": "",
+            "start": "2022"
         },
         {
             "name": "GA Event Tracking Service",
@@ -608,7 +617,8 @@
                 "Engineered a sophisticated first-click tracking mechanism to prevent duplicate event submissions and maintain data accuracy",
                 "Established an automated CI/CD pipeline for seamless package versioning and distribution through NPM, ensuring reliable and consistent updates"
             ],
-            "url": ""
+            "url": "",
+            "start": "2022"
         },
         {
             "name": "Email Validation Tool",
@@ -625,7 +635,8 @@
                 "Allowed users to paste in or upload HTML and run it through the tests.",
                 "Added the ability for the Email team to add their own tests to the tool as needed."
             ],
-            "url": ""
+            "url": "",
+            "start": "2018"
         },
         {
             "name": "Teachers App",
@@ -647,7 +658,8 @@
                 "Created a bank of student evaluation comments that can be used and personalized for each evaluation.",
                 "Added support for drag and drop of banked comments into a student evaluation"
             ],
-            "url": ""
+            "url": "",
+            "start": "2017"
         }
     ]
 }
