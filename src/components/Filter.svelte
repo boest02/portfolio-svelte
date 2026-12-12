@@ -58,7 +58,11 @@
         <label for="filter">Filter {type}</label>
         <div class="input-button">
             <input required bind:value={searchInputValue} placeholder="add a filter" type="search" name="filter" id="filter">
-            <button type="submit" class="search" title="filter..."><i class="fa-solid fa-bolt"></i></button>
+            <button type="submit" class="search" title="Apply filter" aria-label="Apply filter">
+                <svg class="filter-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 5h16l-6.5 7.2v5.3l-3 1.5v-6.8L4 5z" />
+                </svg>
+            </button>
         </div>
     </form>
 
@@ -117,13 +121,14 @@
                     box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2), -1px -1px 4px rgba(255, 255, 255, 0.3);
                     cursor: pointer;
 
-                    i {
+                    .filter-icon {
+                        display: block;
                         color: #fff;
                     }
 
                     &:hover {
                         outline: 1px solid gray;
-                        i {
+                        .filter-icon {
                             color: gold;
                             transform: scale(1.1);
                         }
