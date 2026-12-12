@@ -59,7 +59,7 @@
     <Summary summary={resume.basics.res_summary} title={resume.basics.label} />
     <Skills data={resume.skills || []} />
     <Experience data={resume.work || []} consolidated={resumeConsolidated} />
-    <Education data={resume.education?.length ? [resume.education[0]] : []} />
+    <Education data={resume.education || []} />
   {:catch error}
     <p role="alert">{error.message || "Unable to load resume."}</p>
   {/await}
