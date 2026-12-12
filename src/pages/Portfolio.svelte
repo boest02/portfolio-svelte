@@ -146,15 +146,6 @@
             }
         }
 
-        .flex-wrapper {
-            display: flex;
-            flex-direction: row;
-            justify-content: space-evenly;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-
         &>h2 {
             margin: 20px 0;
             position: absolute;
@@ -280,10 +271,6 @@
 
                         p {
                             font-size: .8rem;
-                        }
-
-                        .info-test-image {
-                            width: 250px;
                         }
 
                     }
