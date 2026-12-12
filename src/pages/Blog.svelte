@@ -14,11 +14,13 @@
 
   const urlParams = new URLSearchParams(window.location.search);
   const requestedPost = urlParams.get("post") || blogPosts[0].fileName;
-  const postObj = blogPosts.find((post) => post.fileName === requestedPost) || blogPosts[0];
-  const currentPost = postObj.fileName;
-  const postUrl = `${window.location.origin}/blog?post=${currentPost}`;
+  let currentPost = blogPosts.some((post) => post.fileName === requestedPost)
+    ? requestedPost
+    : blogPosts[0].fileName;
+  $: postObj = blogPosts.find((post) => post.fileName === currentPost) || blogPosts[0];
+  $: postUrl = `${window.location.origin}/blog?post=${currentPost}`;
   let message: HTMLElement;
-  const blogPost = getBlogPost(`/blog/${currentPost}.md`);
+  $: blogPost = getBlogPost(`/blog/${currentPost}.md`);
 
   const copyToClipboard = async () => {
     try {
@@ -32,8 +34,9 @@
 
   const selectHandler = (event: Event) => {
     const target = event.target as HTMLSelectElement;
-    // Navigate to the selected permalink so the post content and page metadata reload together.
-    window.location.assign(`/blog?post=${encodeURIComponent(target.value)}`);
+    currentPost = target.value;
+    const nextUrl = `/blog?post=${encodeURIComponent(currentPost)}`;
+    window.history.pushState({}, "", nextUrl);
   };
 
   document.body.setAttribute("data-page-name", "blog");
