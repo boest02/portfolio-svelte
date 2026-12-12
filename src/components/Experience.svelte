@@ -4,8 +4,6 @@
   export let data: any[] = [];
   export let consolidated: boolean = true;
 
-  let sliceCount: number = 5;
-
   const consolidateByCompany = (jobs: any[]) =>
     jobs.reduce((acc, job) => {
       acc[job.name] =
@@ -14,7 +12,7 @@
     }, []);
 
   $: experienceList = consolidated
-    ? consolidateByCompany(data.slice(0, sliceCount))
+    ? consolidateByCompany(data)
     : data.slice(0, sliceCount);
 </script>
 
