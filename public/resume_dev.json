@@ -75,7 +75,9 @@
                 "Built read-only MCP integrations that gave two engineering teams AI-assisted access to GCP application logs and build/deployment logs. Used these capabilities to investigate noisy production errors, including tracing a stream of approximately 70,000 daily errors to root cause.",
                 "Automated recurring engineering operations, including 15-minute production health checks with log-based triage and alerts, daily defect reporting, ticket and email digests, and AI review checks on merge requests before human review.",
                 "Authored 105 GitLab merge requests, 80 of which merged, and reviewed/approved 253 teammate merge requests that merged between mid-June and November 8, 2026. Helped establish a peer-review-first process supported by automated checks.",
-                "Led the migration of customer-facing address search from Google Places to Precisely, using provider abstraction, feature flags, and automatic Google failover to reduce deployment risk."
+                "Led the migration of customer-facing address search from Google Places to Precisely, using provider abstraction, feature flags, and automatic Google failover to reduce deployment risk.",
+                "Contributed to ongoing security remediation by reviewing and prioritizing 118 open findings, coordinating dependency-related fixes, and tracking remediation progress with the engineering team.",
+                "Built Merge Me, an AI-developed GitLab merge request review board with GitLab sign-in, label-based grouping, claim/release workflows, and caching to limit API load; currently demonstrating it to the team for potential adoption."
             ]
         },
         {
