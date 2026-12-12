@@ -4,15 +4,16 @@
 
   type Post = { title: string; fileName: string };
 
+  // Keep the newest article first so it is also the default blog post.
   const blogPosts: Post[] = [
-    { title: "Vanilla CSS vs Tailwind CSS", fileName: "000001" },
-    { title: "The Hidden Costs of Overloading Your Project with NPM Packages", fileName: "000002" },
-    { title: "CSS Nesting: When to Use It and When to Avoid It", fileName: "000003" },
     { title: "AI Prompts Are the New Programming Language", fileName: "000004" },
+    { title: "CSS Nesting: When to Use It and When to Avoid It", fileName: "000003" },
+    { title: "The Hidden Costs of Overloading Your Project with NPM Packages", fileName: "000002" },
+    { title: "Vanilla CSS vs Tailwind CSS", fileName: "000001" },
   ];
 
   const urlParams = new URLSearchParams(window.location.search);
-  const requestedPost = urlParams.get("post") || "000001";
+  const requestedPost = urlParams.get("post") || blogPosts[0].fileName;
   const postObj = blogPosts.find((post) => post.fileName === requestedPost) || blogPosts[0];
   const currentPost = postObj.fileName;
   const postUrl = `${window.location.origin}/blog?post=${currentPost}`;
@@ -31,7 +32,8 @@
 
   const selectHandler = (event: Event) => {
     const target = event.target as HTMLSelectElement;
-    window.location.href = `/blog?post=${target.value}`;
+    // Navigate to the selected permalink so the post content and page metadata reload together.
+    window.location.assign(`/blog?post=${encodeURIComponent(target.value)}`);
   };
 
   document.body.setAttribute("data-page-name", "blog");
